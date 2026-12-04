@@ -1,5 +1,1595 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 75,
+      "end_time": 80,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium close-up captures the priest inside a beautifully decorated church as his prayer is interrupted by the sound of gunfire. His startled expression conveys his shock as the shooting disrupts the peaceful religious setting. The scene is accompanied by dramatic non-diegetic music, combined with the diegetic sound of gunfire, which intensifies the tension and emphasizes the sudden violence taking place outside. This is the first scene in which the priest is introduced. The contrast between the peaceful atmosphere of the church and the sounds of gunfire highlights the disruption caused by the Mexican Revolution, showing how the violence of the conflict reaches even religious spaces."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        },
+        {
+          "tag": "Church Interior",
+          "category": "Church Setting"
+        }
+      ],
+      "uuid": "2bd2ebf0-85e0-4a5f-95d7-5c441cc89d5e"
+    },
+    {
+      "start_time": 98,
+      "end_time": 118,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A slightly low-angle long shot captures the church situated on top of a hill as the sound of gunfire continues in the background. The scene is accompanied by the same dramatic non-diegetic music and diegetic sounds of shooting heard in the previous scene, maintaining the tension and emphasizing the violence taking place during the Mexican Revolution. The church's position on the hill makes it stand out within the landscape, while the continued gunfire contrasts with its religious and peaceful purpose. This contrast emphasizes how the violence of the Revolution disrupts even spaces associated with faith and sanctuary."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church Exterior",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "114f3198-7fdd-40a7-bee9-b12ffa2d966f"
+    },
+    {
+      "start_time": 147,
+      "end_time": 160,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A slightly low-angle close-up captures the church, with only a small portion of the sky visible in the background. The tight framing draws attention to the church's beautiful architecture and its imposing presence. The sound of the church bells ringing is accompanied by the same dramatic non-diegetic music and diegetic sounds of gunfire heard in the previous scenes. The combination of the ringing bells and gunfire intensifies the atmosphere of tension and emphasizes the ongoing violence surrounding the church during the Mexican Revolution."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church Exterior",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "be14acf3-3999-4b01-92fe-1673a2136628"
+    },
+    {
+      "start_time": 177,
+      "end_time": 216,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal long shot captures a group of soldiers marching together, with the surrounding landscape visible in the background. As the soldiers continue marching, the camera slowly pans to the left, following their movement in that direction. In the background, a church can be seen situated on top of a hill, while another church appears in the direction the soldiers are heading. The scene is accompanied primarily by diegetic church bells, which continue as the soldiers march through the town. The presence of the churches and the recurring sound of the bells establish the importance of religion within the town's setting during the Mexican Revolution."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church Exterior",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "c5ea55b5-47cd-4bfd-aa01-96de293d8dd4"
+    },
+    {
+      "start_time": 234,
+      "end_time": 243,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal long shot captures General José Juan Reyes on horseback, with the church visible in the background. He appears to give an order to one of his soldiers to arrest the town crier. The framing allows both the character and the surrounding town to remain visible, establishing the setting while showing General Reyes exercising his authority over the soldiers. His position on horseback also emphasizes his military role and leadership within the revolutionary forces. The scene is accompanied by the same diegetic sound of church bells heard in the previous scenes, which continues to establish the church as a recurring presence within the town."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "bd5580fb-eba5-4351-a57c-6eb031037757"
+    },
+    {
+      "start_time": 305,
+      "end_time": 311,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The scene fades into a horizontal medium shot capturing several women wearing veils as they kneel and pray in front of what appears to be a shrine or altar with a statue. The camera is positioned behind the women, allowing their veils and the backs of their heads to remain visible in the foreground. A crucifix stand is also visible on the right side of the frame, closer to the camera. The camera then moves closer to the shrine before tilting to the left, revealing a medium close-up of Beatriz Peñafiel, who is not shown praying alongside the other women. Although she is not actively participating in the prayer, her presence within the religious setting suggests her own devotion. The scene emphasizes the importance of Catholicism within the town and introduces Beatriz in a setting closely associated with religious faith."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Statue",
+          "category": "Religious Imagery"
+        },
+        {
+          "tag": "Crucifix",
+          "category": "Sacred Objects"
+        }
+      ],
+      "uuid": "965aded0-c09d-46cf-a085-c29c6812738f"
+    },
+    {
+      "start_time": 357,
+      "end_time": 365,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal full long shot captures several people gathered inside a house, including the priest wearing his cassock. The framing allows the full bodies of the characters to remain visible as they stand close to Beatriz while discussing the town being taken over. As the conversation continues, the camera pans toward the priest before transitioning into a medium close-up of another character. The wider framing establishes the group and their interaction within the house, while the camera movement gradually shifts the viewer's attention toward the characters participating in the conversation."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        }
+      ],
+      "uuid": "d4ca10e3-8059-4023-8352-1381e2bcb829"
+    },
+    {
+      "start_time": 415,
+      "end_time": 449,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal medium shot captures the priest and Beatriz facing each other as they speak, with both characters visible from approximately the waist up. The priest reassures Beatriz by telling her not to worry, explaining that God is always just and that he and the general were like brothers because they attended seminary together. His words reveal his personal connection to General Reyes and his confidence in their past relationship. The mention of their shared religious education also introduces a connection between the priest and the general through their Catholic background."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        }
+      ],
+      "uuid": "cceaf3a9-e593-4b28-b318-1ea868669357"
+    },
+    {
+      "start_time": 462,
+      "end_time": 466,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal full shot captures the priest accompanied by several soldiers as they walk out of the house to meet with General Reyes. The framing allows the characters' full bodies and some of their surroundings to remain visible as they move together. The scene shows the priest's willingness to approach General Reyes, further establishing their personal connection and the priest's role in the events unfolding in the town."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        }
+      ],
+      "uuid": "6dc43c20-9e04-4519-8674-63deb6192c36"
+    },
+    {
+      "start_time": 479,
+      "end_time": 486,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The camera captures the priest walking alongside the soldiers toward the location where General Reyes is stationed. The priest is seen from behind as he walks with the soldiers. His body language suggests concern as he approaches the scene, particularly when someone is shot."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        }
+      ],
+      "uuid": "cd8f114b-ca7b-4eb0-9a20-141c4dbfa0c1"
+    },
+    {
+      "start_time": 492,
+      "end_time": 1625,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This sequence develops the relationship between the priest and General Reyes, revealing both their close personal bond and the differences in their beliefs and values. Their reunion reflects the affection they share from having attended seminary together, with their playful exchanges showing a more familiar and personal side of Reyes. However, their friendship is complicated by the priest's disapproval of the treatment of the townspeople, as he refuses to abandon those being held by the revolutionary forces and openly challenges Reyes's actions. The priest's visible distress as he witnesses the violence further establishes him as a moral voice within the film, particularly as he attempts to remind Reyes of the religious values and principles they once shared. Their later conversations explore the tension between religion and revolutionary ideals, as Reyes defends his efforts to uplift the people while the priest questions the methods used to achieve this goal. At the same time, the revelation of Mr. Roberts's intention to marry Beatriz introduces an important romantic conflict, as Reyes has already developed feelings for her. Overall, the sequence highlights the priest's role as both a close friend and a moral influence on Reyes, while establishing the personal, religious, and political conflicts that will continue to develop throughout the film."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Key Sequence",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        }
+      ],
+      "uuid": "ac6283d1-fc88-49e2-b24f-c35b55d175f0"
+    },
+    {
+      "start_time": 492,
+      "end_time": 581,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The priest reunites with General Reyes, and the two greet each other with genuine excitement and affection. Their warm interaction reflects their close personal relationship, as they previously attended seminary together and describe having been like brothers. Reyes even makes a humorous remark about the many churches in Cholula, showing a more familiar and playful side of his personality. However, their reunion also reveals differences in their positions, as the priest has come to accompany the men being held by the revolutionary forces. When Reyes orders his soldiers to take the men outside, the priest objects, making it clear that he has come to stay with them. Despite their friendship, the priest does not hesitate to question Reyes's actions, reminding him of the values they once shared through their religious education. This interaction introduces the priest as a moral influence in Reyes's life, someone who can challenge his decisions because of their shared past and personal bond."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        }
+      ],
+      "uuid": "d6a3dbcf-87f4-4e14-a934-d9430bc56cca"
+    },
+    {
+      "start_time": 650,
+      "end_time": 652,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium close-up captures the priest as he calls out \"Don Carlos!\" His expression suggests a sense of alarm or concern as he reacts to what is happening around him. The closer framing draws attention to his facial expression, emphasizing his reaction and the tension of the moment."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        }
+      ],
+      "uuid": "a0d28c17-5f51-49e8-a908-518f664fdf33"
+    },
+    {
+      "start_time": 905,
+      "end_time": 914,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A shot captures one of the town's residents being taken away by General Reyes's soldiers as he repeatedly cries out \"¡Mi virgencita!\" His desperate expression and invocation of the Virgin Mary convey his fear as he is removed by the revolutionary forces. His use of religious language reflects the importance of Catholic devotion within the town, particularly during moments of distress and uncertainty. The scene also reinforces the authority exercised by General Reyes and his soldiers over the town's residents."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        }
+      ],
+      "uuid": "9d513ce3-5edb-4b44-8154-3afad4ad1f77"
+    },
+    {
+      "start_time": 914,
+      "end_time": 918,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium close-up captures the priest with his hand near his chest, appearing visibly distraught as he reacts to the events taking place around him. The scene is accompanied by dramatic non-diegetic music and the diegetic sound of screaming, which intensify the emotional weight of the moment and emphasize the priest's distress. His expression reflects the impact of witnessing the treatment of the townspeople and the violence carried out by the revolutionary forces."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "ab48276e-7bd9-4908-8d70-3b55e7c1fe03"
+    },
+    {
+      "start_time": 1011,
+      "end_time": 1033,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal full shot captures Mr. Roberts and General Reyes with the priest positioned between them. During their conversation, Roberts explains that he is the engineer responsible for building the dam and requests a safe-conduct to travel to Mexico City to purchase a wedding dress. He then reveals that he intends to marry Beatriz, the daughter of Don Carlos Peñafiel. The priest's presence during this exchange is significant, as he serves as a familiar figure to General Reyes and is present when Roberts reveals his intentions toward Beatriz. This revelation is particularly important because General Reyes has already developed feelings for Beatriz, making Roberts an unexpected obstacle to his romantic intentions. Although Reyes grants Roberts permission to travel, the scene introduces the romantic conflict that will develop throughout the film."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        }
+      ],
+      "uuid": "02266302-2129-4402-bd3e-400fbce63d45"
+    },
+    {
+      "start_time": 1165,
+      "end_time": 1170,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium close-up captures the priest looking toward the surrounding activity. After receiving permission from General Reyes to establish a school, the character is heard whistling off-screen. The whistling continues over the shot of the priest, creating an auditory connection between the two moments."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        }
+      ],
+      "uuid": "094b7d62-09b9-4a89-83a5-7cdeb44a5c6d"
+    },
+    {
+      "start_time": 1217,
+      "end_time": 1625,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal shot from a slightly low angle captures the priest seated, with mainly his head visible, while General Reyes is shown from the waist up. Reyes offers the priest a drink, which he refuses, explaining that he does not drink. Reyes then asks where the church's money is, to which the priest responds that he has no money and that the church possesses other valuable objects. The camera then cuts to a horizontal full shot, revealing more of the room, with the priest seated in a chair and Reyes standing. As their conversation shifts to a painting of the Three Wise Men by Rodríguez, the two begin discussing the role of religion and the revolutionary movement. Reyes argues that the revolution is intended to uplift the people, while the priest questions this purpose. Their exchange reveals the differences in their beliefs and how each understands their responsibility toward the community. They eventually discuss Adelita, with Reyes expressing affection toward her and comparing her to a daughter. The priest remarks that Reyes would have made a good priest, to which Reyes responds that he is free to continue celebrating Mass and practicing his religion as he wishes. The priest eventually leaves, while Reyes makes a final remark about the painting. This exchange highlights the contrast between Reyes"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Significant Scene",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        },
+        {
+          "tag": "Painting",
+          "category": "Religious Imagery"
+        }
+      ],
+      "uuid": "f36e02ca-c75c-4066-9176-8a1996df584a"
+    },
+    {
+      "start_time": 1737,
+      "end_time": 1744,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium long shot captures the exterior of the church, with very little of the surrounding area visible. The scene is accompanied by slightly somber yet uplifting celestial non-diegetic music, creating a reflective atmosphere that emphasizes the religious significance of the location."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church Exterior",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "913eea01-280e-4637-be7a-7e7017d651fe"
+    },
+    {
+      "start_time": 1744,
+      "end_time": 1826,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The scene is primarily composed of medium shots, with occasional close-ups of Beatriz and the priest as they engage in conversation. The priest serves as a mediator between Beatriz and General Reyes, attempting to communicate between the two as tensions surrounding their relationship begin to develop. His involvement highlights his position as a religious and trusted figure within the community, placing him in a role where he can intervene in personal matters and offer guidance. The scene is accompanied by slightly melodic diegetic music, which contributes to the atmosphere of their interaction."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church Exterior",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "ce46f4cf-90e6-4dfa-becc-8bde72dcb3af"
+    },
+    {
+      "start_time": 1826,
+      "end_time": 1833,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A long shot captures Beatriz leaving the church grounds as the priest remains behind, watching her walk away. Both characters are seen from behind, allowing the viewer to observe Beatriz's departure and the priest's position as she leaves. A cross is also visible within the frame, reinforcing the religious setting and the priest's connection to the church. The scene is accompanied by slightly melodic diegetic music."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Cross",
+          "category": "Sacred Objects"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "39a2d949-e89c-4c86-a9a5-1b3fddbd8831"
+    },
+    {
+      "start_time": 1833,
+      "end_time": 1836,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium close-up frames Beatriz from the waist down as she walks, with a rosary visible in her hand. The rosary emphasizes her personal religious devotion and suggests the importance of faith in her life, further establishing her connection to the Catholic faith."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Rosary",
+          "category": "Marian Devotion"
+        }
+      ],
+      "uuid": "ffd97eaf-6488-4672-9aad-60ace3085d2e"
+    },
+    {
+      "start_time": 1884,
+      "end_time": 1887,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium close-up captures Beatriz bending down as she adjusts her dress to cover her legs, with the rosary visible once again. Her gesture reflects her modesty and discomfort with the attention she receives from General Reyes and the other men, whose gazes she does not welcome. The repeated presence of the rosary further emphasizes her religious devotion and the importance of modesty in her personal values. The camera then cuts to a full-body shot of Beatriz, revealing her entire figure."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Rosary",
+          "category": "Marian Devotion"
+        }
+      ],
+      "uuid": "fb2d84dd-edc8-4ade-a9f8-61c4c6ca1347"
+    },
+    {
+      "start_time": 1965,
+      "end_time": 1993,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A long shot captures Beatriz walking as General Reyes follows her on horseback, with the church initially visible in the background. The camera follows their movement, causing the church to gradually disappear from the frame as they move farther away. The scene is accompanied by melodic non-diegetic music, which adds a romantic quality to the moment and emphasizes Reyes's continued pursuit of Beatriz."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church Exterior",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "2cc225b3-daa1-44f7-8057-3a14a198bdd7"
+    },
+    {
+      "start_time": 1997,
+      "end_time": 2008,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A long shot captures Beatriz walking toward the camera as General Reyes follows her on horseback. The camera remains positioned in front of the characters, following their movement as they continue forward. The scene is accompanied by melodic non-diegetic music, which adds a romantic quality to the moment and emphasizes Reyes's continued pursuit of Beatriz."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church Exterior",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "989b0e02-2f3b-44d0-bb29-85261da2b169"
+    },
+    {
+      "start_time": 2008,
+      "end_time": 2028,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A long shot captures Beatriz stopping along the road, with the exterior of the church looming in the background. She then turns and enters a nearby shop identified by the sign \"La Explosión, Cerería y Cuetería,\" which sells candles and fireworks. The prominent church in the background maintains the religious imagery present throughout these scenes, while the shop's name and religious merchandise reinforce the connection to Catholic traditions."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church Exterior",
+          "category": "Church Setting"
+        }
+      ],
+      "uuid": "10bac12a-cd4b-4a5f-9fec-08be58a4a981"
+    },
+    {
+      "start_time": 2028,
+      "end_time": 2034,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A long shot captures Beatriz inside the church shop alongside the vendor, showing both characters' full bodies. Various religious objects are visible throughout the shop, including candles, rosaries, and a statue of the Virgin Mary. The presence of these objects establishes the shop as a place centered around Catholic religious practices and traditions."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Statue",
+          "category": "Religious Imagery"
+        },
+        {
+          "tag": "Crucifix",
+          "category": "Sacred Objects"
+        },
+        {
+          "tag": "Cross",
+          "category": "Sacred Objects"
+        }
+      ],
+      "uuid": "a824f6e0-9e8e-44be-a527-be8295f7c588"
+    },
+    {
+      "start_time": 2043,
+      "end_time": 2062,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Beatriz purchases fireworks inside the shop, with statues of the Virgin Mary and Saint Thérèse of Lisieux visible among the religious objects. Both figures hold an important place in Catholicism, representing devotion, faith, and spiritual guidance. The Virgin Mary is central to Catholic veneration as the mother of Jesus, while Saint Thérèse of Lisieux is particularly known for her teachings on humility and her devotion to God through everyday acts. Their presence within the shop highlights the importance of saints and religious imagery within Catholic practices and traditions."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Statue",
+          "category": "Religious Imagery"
+        }
+      ],
+      "uuid": "4bbb44ad-f44e-444e-8f83-d8aeee8893db"
+    },
+    {
+      "start_time": 2165,
+      "end_time": 2193,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A long shot captures Beatriz arriving home and speaking with the maid about her father. Her rosary can be seen dangling from her hand before she puts it away. The repeated presence of the rosary emphasizes its personal significance and its association with Beatriz's Catholic faith."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Rosary",
+          "category": "Marian Devotion"
+        }
+      ],
+      "uuid": "c93f360e-8e36-464e-bc60-8c3876493afe"
+    },
+    {
+      "start_time": 2247,
+      "end_time": 2271,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium close-up captures Beatriz speaking with the American inside her home, with a statue of the Virgin Mary visible in the background. The statue reflects the presence of Catholic religious imagery within her domestic space. The Virgin Mary holds a central place in Catholicism as the mother of Jesus and is often regarded as a symbol of maternal protection, compassion, and devotion. Its presence helps establish the importance of religious traditions within Beatriz's personal surroundings."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Statue",
+          "category": "Religious Imagery"
+        }
+      ],
+      "uuid": "6beaff5b-1abf-405a-9f27-50034d1db77c"
+    },
+    {
+      "start_time": 2327,
+      "end_time": 2660,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A sequence of shots captures General José Juan Reyes arriving at and entering the church, beginning with a long shot of him riding his horse toward the entrance before dismounting. A cross is visible in the background, establishing the Catholic significance of the location. The camera then follows Reyes from behind as he enters the church, showcasing its majestic architecture. As he enters, the diegetic singing of \"Ave Maria\" begins, creating a solemn and devotional atmosphere. The camera cuts to slightly low-angle shots of the choir children and priest singing, while also showcasing the church's magnificent ceiling and angelic decorations. \"Ave Maria\" is a traditional Catholic prayer dedicated to the Virgin Mary, expressing devotion and asking for her intercession and protection. As the choir continues singing, the camera follows Reyes walking toward the altar, where he pauses to observe a beggar praying before removing his shoes and kneeling to pray himself. His actions reveal a more humble and reverent side of his character, contrasting with his military authority. A low-angle POV shot then follows his line of sight, revealing the church's opulent interior, including a painting of the Nativity, the Coronation of the Virgin Mary in Heaven, and a small shrine dedicated to the Virgin Mary. These religious images emphasize the importance of Catholic iconography and Marian devotion within the community. The sequence concludes with a close-up of the priest's face as he continues singing \"Ave Maria,\" reinforcing the spiritual atmosphere and the central role of Catholicism throughout the film."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Key Sequence",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church Exterior",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Church Interior",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Ave Maria",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Choir",
+          "category": "Clerical Figure"
+        }
+      ],
+      "uuid": "b426cf59-b309-4f9c-a65c-fc4b0b6c9d0f"
+    },
+    {
+      "start_time": 2327,
+      "end_time": 2336,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A long shot captures General José Juan Reyes riding his horse toward the entrance of the church. As he approaches, he dismounts from the horse and gets off, with the church entrance and a cross visible in the background. The framing allows both the general and his horse to remain visible while establishing the religious setting of the scene. The presence of the cross reinforces the Catholic significance of the location, while the general's arrival at the church places him in direct proximity to one of the town's central religious spaces."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Cross",
+          "category": "Sacred Objects"
+        }
+      ],
+      "uuid": "46823321-b22f-4c9b-8b17-28d5fa7ba09a"
+    },
+    {
+      "start_time": 2336,
+      "end_time": 2348,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal shot captures General José Juan Reyes entering the church, with the camera positioned behind him as he walks toward the entrance. The framing emphasizes the church's imposing presence, showcasing its architectural grandeur as it occupies the right and center portions of the frame. The camera's position allows the viewer to follow the general's movement into the religious space while drawing attention to the church's majestic appearance. As he enters, the diegetic sound of \"Ave Maria\" begins to play, introducing a solemn and religious atmosphere that emphasizes the significance of the church as a sacred space. The combination of the church's prominent architecture and the religious music reinforces the recurring importance of Catholicism throughout the film."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church Exterior",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "704a1830-b362-43ef-a90f-5d6c717bc597"
+    },
+    {
+      "start_time": 2348,
+      "end_time": 2358,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A slightly low-angle shot captures the choir children singing as the priest leads them in the performance of \"Ave Maria.\" The framing draws attention to the children positioned in the foreground while also showcasing the church's magnificent ceiling, decorated with beautiful architectural details and angelic figures. The low camera angle emphasizes the height and grandeur of the church, reinforcing its majestic appearance and creating a sense of reverence within the religious setting. The scene is accompanied by the diegetic music of \"Ave Maria,\" a traditional Catholic prayer addressed to the Virgin Mary that reflects devotion, faith, and reverence. The hymn is particularly significant within the Catholic tradition, as it expresses a plea for the Virgin Mary's intercession and protection. Its presence in the scene reinforces the importance of Marian devotion within the town's religious practices while contributing to the solemn and spiritual atmosphere of the church. The combination of the children's singing, the priest's leadership, and the church's elaborate architecture emphasizes the central role of Catholicism in the community."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Ave Maria",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        },
+        {
+          "tag": "Choir",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Church Interior",
+          "category": "Church Setting"
+        }
+      ],
+      "uuid": "b5df0bfd-6386-496b-a781-4c5566ebb37d"
+    },
+    {
+      "start_time": 2358,
+      "end_time": 2382,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal full-body long shot captures General Reyes walking through the church as the choir continues singing \"Ave Maria\" in the background. The camera follows his movement as he makes his way toward the altar, maintaining a view of his full figure and the surrounding religious interior. Along the way, he pauses to look toward a beggar who is kneeling and praying, briefly directing his attention toward the individual before continuing toward the altar. Once he reaches the area near the altar, Reyes removes his shoes by unbuckling them and then kneels down to pray. His actions reveal a more humble and reverent side of his character, contrasting with his usual position of military authority. The continued singing of \"Ave Maria\" reinforces the solemn atmosphere and emphasizes the significance of the church as a place of worship, where Reyes temporarily sets aside his military role to participate in an act of Catholic devotion."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Ave Maria",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        },
+        {
+          "tag": "Prayer",
+          "category": "Ritual Practice"
+        },
+        {
+          "tag": "Church Interior",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Prayer",
+          "category": "Ritual Practice"
+        }
+      ],
+      "uuid": "e2ac83c4-0f45-4329-8ad9-fcf02e89b77d"
+    },
+    {
+      "start_time": 2382,
+      "end_time": 2400,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A slightly low-angle shot captures the priest singing alongside the choir children, with the priest taking a more prominent role in the central singing of \"Ave Maria.\" The framing continues to showcase the church's magnificent ceiling and its elaborate architectural details, including the angelic figures, reinforcing the grandeur of the religious interior. The priest's prominent singing draws attention to his role as a religious leader within the community, while the children's participation contributes to the sense of collective devotion. His expressive and confident vocal performance adds emotional depth to the hymn, emphasizing the solemnity and beauty of the musical moment. The continued diegetic singing of \"Ave Maria,\" a traditional Catholic prayer dedicated to the Virgin Mary, reinforces the themes of faith, devotion, and reverence that are central to the scene."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Ave Maria",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        },
+        {
+          "tag": "Choir",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Church Interior",
+          "category": "Church Setting"
+        }
+      ],
+      "uuid": "6ca152f4-a1ab-4bd2-902c-159dc534a1e6"
+    },
+    {
+      "start_time": 2400,
+      "end_time": 2439,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A low-angle POV shot captures the church's magnificent interior as General José Reyes approaches the altar. The camera moves forward, following his line of sight and gradually revealing the opulence of the religious space, including its elaborate decorations and architectural details surrounding the altar. The low-angle perspective emphasizes the church's impressive height and grandeur, drawing attention to the magnificence of its interior from Reyes's apparent point of view. The scene continues to be accompanied by the diegetic singing of \"Ave Maria,\" maintaining the solemn and devotional atmosphere established in the previous shots. The combination of the POV perspective, low-angle composition, and continued religious hymn emphasizes the spiritual significance of the church and allows the viewer to experience the grandeur of the religious space alongside Reyes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Ave Maria",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        },
+        {
+          "tag": "Church Interior",
+          "category": "Church Setting"
+        }
+      ],
+      "uuid": "5c306845-2789-4bf4-84a3-469797a4c3d7"
+    },
+    {
+      "start_time": 2462,
+      "end_time": 2501,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium close-up captures the priest singing \"Ave Maria\" as he leads the choir in the religious hymn. The closer framing draws attention to his facial expressions and vocal performance, emphasizing his emotional involvement in the singing. His prominent role in the performance reflects his position as a religious leader within the community and his devotion to Catholic traditions. The scene continues to be accompanied by the diegetic singing of \"Ave Maria,\" a traditional Catholic prayer dedicated to the Virgin Mary that expresses reverence, devotion, and a plea for her intercession. The priest's expressive performance adds to the solemn and spiritual atmosphere of the church, reinforcing the importance of religious faith throughout the film."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Ave Maria",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Church Interior",
+          "category": "Church Setting"
+        }
+      ],
+      "uuid": "53f93970-c094-4603-a63c-4fdd82db9617"
+    },
+    {
+      "start_time": 2501,
+      "end_time": 2531,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal shot captures General Reyes walking through the church as the camera follows his movement, gradually revealing several important examples of Catholic religious imagery within the interior. Among the visible decorations are a painting depicting the Nativity, representing the birth of Jesus Christ, and another depicting the Coronation of the Virgin Mary in Heaven, an important Catholic belief that recognizes Mary's exalted position as Queen of Heaven following her Assumption. The camera also reveals a small altar shrine dedicated to the Virgin Mary, further emphasizing the importance of Marian devotion within the church. In Catholicism, the Virgin Mary holds a particularly significant role as the mother of Jesus and is venerated as an important figure of intercession, compassion, and spiritual guidance. The presence of these religious artworks and devotional spaces highlights the richness of Catholic iconography and the importance of the Virgin Mary within traditional Catholic practices. As Reyes continues walking through the church, the camera allows the viewer to appreciate the abundance of religious imagery surrounding him, reinforcing the church's spiritual significance and the recurring presence of Catholicism throughout the film."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Crucifix",
+          "category": "Sacred Objects"
+        },
+        {
+          "tag": "Ave Maria",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        },
+        {
+          "tag": "Church Interior",
+          "category": "Church Setting"
+        }
+      ],
+      "uuid": "aaa5a54b-11dd-4466-b3d3-52774dee17d6"
+    },
+    {
+      "start_time": 2531,
+      "end_time": 2574,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A close-up captures primarily the priest's face as he continues singing \"Ave Maria.\" The tight framing draws attention to his facial expressions and the emotion conveyed through his singing, emphasizing his involvement in the religious performance. His expressive delivery highlights the solemnity and reverence associated with the hymn. The diegetic singing of \"Ave Maria,\" a traditional Catholic prayer dedicated to the Virgin Mary, continues to establish a deeply devotional atmosphere within the church, reinforcing the importance of Marian devotion and Catholic worship throughout the sequence."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Ave Maria",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Church Interior",
+          "category": "Church Setting"
+        }
+      ],
+      "uuid": "768bfd1e-b947-49af-a7fd-3ada79fc7f81"
+    },
+    {
+      "start_time": 2574,
+      "end_time": 2660,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A high-angle POV shot captures General Reyes from the priest's perspective as he notices him from the choir loft after finishing the performance of \"Ave Maria.\" The priest then makes his way downstairs to greet the general while the choir children continue singing in the background. Reyes explains that he wanted to come and greet him, to which the priest responds warmly, expressing his happiness at seeing him and reassuring him that he is not bothering him before asking how he can help. Their friendly exchange reflects their close personal relationship and familiarity, establishing a warm reunion between the two characters. The continued diegetic singing of the children maintains the religious atmosphere of the church while their conversation begins to shift the focus toward their personal relationship."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Ave Maria",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        },
+        {
+          "tag": "Church Interior",
+          "category": "Church Setting"
+        }
+      ],
+      "uuid": "ad92a0d1-1346-4abd-aaff-9170d4cd2687"
+    },
+    {
+      "start_time": 2660,
+      "end_time": 3038,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A significant scene captures General Reyes and the priest engaging in a conversation inside the church, with a statue of Saint Francis of Assisi and a painting of the Three Wise Men visible within the setting. Reyes expresses admiration for the painting, describing the Three Kings as symbols of power, purity, and charity, and connecting these qualities to Jesus Christ. He then shifts the conversation to his growing feelings for a woman, enthusiastically describing her beauty and asking the priest to identify her. When the priest reveals that he is referring to Beatriz Peñafiel, he also informs Reyes that she is engaged to the American, Mr. Roberts. Reyes immediately declares that he will not lose her, revealing the intensity of his romantic interest. The priest responds with frustration toward Reyes's forceful nature, reminding him that Beatriz is a good woman and that pursuing her in this manner would be like taking something from another person's home. Reyes, however, remains determined and asks whether Beatriz is in love with the American. The priest admits that he does not know. This exchange establishes the romantic conflict surrounding Beatriz while highlighting the contrast between Reyes's passionate and impulsive approach to love and the priest's more cautious moral perspective. Their discussion of the Three Wise Men and their association with power, purity, and charity also introduces religious values that contrast with Reyes's determination to pursue Beatriz despite her existing engagement."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Significant Scene",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Crucifix",
+          "category": "Sacred Objects"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        }
+      ],
+      "uuid": "15eb5703-b422-468c-adf5-2f017e8160f5"
+    },
+    {
+      "start_time": 3091,
+      "end_time": 3086,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal shot captures several soldiers passing through the scene as the camera briefly shifts its focus toward what appears to be a religious tapestry depicting a possible saint. The brief emphasis on the tapestry draws attention to the presence of Catholic religious imagery within the setting, reinforcing the recurring importance of religious iconography throughout the film. Its placement within the surrounding environment also highlights how religious symbols remain present in everyday spaces, even as the revolutionary soldiers move through the town."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        }
+      ],
+      "uuid": "8b74c5e1-af77-4c2b-a173-cbdeb4c20e80"
+    },
+    {
+      "start_time": 3102,
+      "end_time": 3119,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "An extreme long shot captures General Reyes on horseback, with the church prominently visible in the background. The wide framing establishes the surrounding town while emphasizing the church's imposing presence within the landscape. Its prominent position reinforces its importance as a central religious and architectural landmark within the community, contrasting with the military activity taking place in the foreground. The camera then transitions to a long shot of Reyes stopping the execution of Beatriz's father, Don Carlos Peñafiel. The framing allows the general and the surrounding individuals to remain visible, emphasizing his authority over the revolutionary soldiers and his ability to intervene in the events taking place. The scene also introduces an important development in the relationship between Reyes and Beatriz, as his decision to spare her father may influence how she perceives him."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church Exterior",
+          "category": "Church Setting"
+        }
+      ],
+      "uuid": "a929180f-5cf9-4354-b9b0-eee80269f9b0"
+    },
+    {
+      "start_time": 3260,
+      "end_time": 3403,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A mostly horizontal long shot captures the priest, Don Carlos Peñafiel, and Beatriz standing together inside the house as they wait for General Reyes to arrive. The wider framing allows all three characters to remain visible while establishing their positions within the interior setting. Their presence together emphasizes their shared anticipation of the general's arrival, particularly given the uncertainty surrounding Don Carlos's situation. The composition also highlights the priest's involvement alongside Beatriz and her father, reinforcing his role as a trusted religious figure who remains connected to the family during the revolutionary conflict."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        }
+      ],
+      "uuid": "d0b02f6f-a245-4664-850e-e14128a0e409"
+    },
+    {
+      "start_time": 3669,
+      "end_time": 3676,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal shot captures Beatriz lying in her bed with her maid standing nearby. The framing allows both characters and part of the bedroom interior to remain visible, including a rosary hanging on the wall beside the bed. The presence of the rosary emphasizes Beatriz's Catholic devotion and the importance of religious faith within her personal and domestic life. In Catholicism, the rosary is a devotional prayer practice dedicated to reflecting on important events in the lives of Jesus Christ and the Virgin Mary. It is also commonly associated with seeking spiritual guidance, comfort, and protection through prayer. Its placement beside Beatriz's bed suggests that religious devotion remains an important part of her everyday surroundings, reinforcing the recurring presence of Catholic imagery throughout the film."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Rosary",
+          "category": "Marian Devotion"
+        }
+      ],
+      "uuid": "9d91453b-5929-4d3e-8fd0-1f8bc6c9a00e"
+    },
+    {
+      "start_time": 3745,
+      "end_time": 3935,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A sequence of shots begins with a low-angle view of the church, capturing primarily its upper portion, with the priest visible standing on top of the building. The low camera angle emphasizes the church's height and imposing presence, giving the religious structure a sense of authority and prominence within the scene. The composition also places the priest in a visually elevated position, reinforcing his role as a religious and moral figure within the community. The camera then transitions to a long shot in which the church dominates the center of the frame as Beatriz and General Reyes engage in an argument, with closer shots capturing their facial expressions and reactions. Their disagreement escalates when Reyes strikes Beatriz, prompting the priest to intervene. When Reyes also strikes the priest, the confrontation further emphasizes the tension between his forceful behavior and the priest's attempts to uphold moral values. The priest's intervention highlights his role as a mediator and moral authority, attempting to protect Beatriz and challenge Reyes's actions. This moment can also be connected to Catholic teachings, particularly the importance of compassion, respect for others, and the inherent dignity of every person. The church's prominent presence throughout the confrontation reinforces the contrast between the religious values it represents and the violence unfolding before it."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Cross",
+          "category": "Sacred Objects"
+        },
+        {
+          "tag": "Church Exterior",
+          "category": "Church Setting"
+        }
+      ],
+      "uuid": "80b3a59e-3fff-4dbc-b5f1-dd5ce1f9a9bc"
+    },
+    {
+      "start_time": 3935,
+      "end_time": 4113,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal full-body long shot captures Beatriz and the priest inside the church, with a painting of the Virgin Mary holding Baby Jesus visible in the background, alongside a crucifix. The religious imagery establishes the setting as a space of Catholic devotion and provides an important visual connection to their conversation. Beatriz expresses her frustration with General Reyes's behavior, questioning why God allows people like him to exist. In response, the priest directs her attention toward the painting of the Virgin Mary and Baby Jesus, offering a thoughtful theological interpretation of the image as a symbol of humanity. His explanation reflects Catholic teachings on human dignity, compassion, and the possibility of redemption, encouraging Beatriz to look beyond her anger and consider a deeper spiritual perspective. Beatriz's visible surprise at his interpretation suggests that his explanation challenges her existing perception of the general. The scene emphasizes the priest's role as a spiritual guide and moral mediator, using religious imagery and theological reflection to address the conflict between Beatriz and Reyes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        },
+        {
+          "tag": "Crucifix",
+          "category": "Sacred Objects"
+        }
+      ],
+      "uuid": "a32651aa-a9b7-4815-a426-cd60ce859bcf"
+    },
+    {
+      "start_time": 4687,
+      "end_time": 4923,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A sequence of shots begins with a horizontal long shot capturing Beatriz kneeling in prayer inside the church, with the camera positioned behind her. She holds her rosary as she faces the altar, which occupies the center of the frame and is decorated with angel statues. The composition emphasizes the church's sacred atmosphere and Beatriz's personal devotion to Catholicism. The camera eventually transitions to a medium close-up of General Reyes and Beatriz as they speak. Reyes explains that he wants to apologize to her within this sacred space, acknowledging his wrongdoing and even apologizing for loving her. The church is particularly significant to this exchange because, within Christianity, forgiveness is a central value associated with repentance, humility, and reconciliation. By choosing the church as the setting for his apology, Reyes places their conversation within a religious environment that emphasizes the importance of acknowledging one's actions and seeking forgiveness. His apology also reveals a more vulnerable side of his character as he expresses his feelings toward Beatriz. The scene is accompanied by soft, slow instrumental guitar music, which serves as non-diegetic sound and adds emotional depth to their interaction, emphasizing the romantic tension and sincerity of the moment."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Significant Scene",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church Interior",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Prayer",
+          "category": "Ritual Practice"
+        },
+        {
+          "tag": "Statue",
+          "category": "Religious Imagery"
+        },
+        {
+          "tag": "Rosary",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "c8421d42-3e80-4fac-a84a-e35093460bc3"
+    },
+    {
+      "start_time": 5174,
+      "end_time": 5287,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The priest informs General Reyes that Beatriz and the American, Mr. Roberts, are getting married. He explains that he is telling him as a friend, revealing that their civil wedding will take place that evening and that he will marry them the following day before God. The revelation clearly affects Reyes, who responds with an apology before preparing to take his leave. The priest wishes him well, asking God to bless him, and the two exchange their goodbyes. This interaction highlights the close friendship between the priest and Reyes, as the priest chooses to be honest with him despite knowing how deeply he feels about Beatriz. His reference to marrying the couple before God emphasizes the importance of the Sacrament of Matrimony within Catholicism. Marriage is recognized as one of the seven sacraments of the Catholic Church and is understood as a sacred, lifelong covenant between a man and a woman, reflecting the union between Christ and the Church. Through this sacrament, the couple makes a commitment to remain faithful to one another and to build a shared life centered on love, mutual support, and faith in God. The priest's intention to officiate their religious wedding the following day therefore distinguishes the civil marriage from the sacramental union celebrated within the Church. His final blessing also reinforces his role as a spiritual guide and reflects the importance of faith, compassion, and friendship throughout the film."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        }
+      ],
+      "uuid": "34e9e465-b65f-45d1-b7b1-a8e177743925"
+    },
+    {
+      "start_time": 5422,
+      "end_time": 5434,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium close-up captures the priest watching Beatriz during her civil wedding, with a visibly saddened expression. The closer framing draws attention to his facial expression, suggesting that he recognizes the emotional weight of the occasion. His sadness may reflect not only his awareness of General Reyes's feelings for Beatriz but also his perception of Beatriz's own sadness during the ceremony. As someone who knows both characters personally, the priest occupies a particularly significant position within the romantic conflict and may recognize that the circumstances surrounding the marriage are more complicated than they appear. His expression conveys a sense of concern and sympathy, reinforcing his role as a compassionate religious figure who remains attentive to the emotional struggles of those around him."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        }
+      ],
+      "uuid": "457716db-d957-4557-8573-ecc1b86c3e71"
+    },
+    {
+      "start_time": 5530,
+      "end_time": 5565,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A shot captures the priest interrupting the wedding proceedings after hearing loud noises outside. He informs those present that the sounds are coming from General Reyes's forces, apparently as they prepare to leave the town. In bringing this to everyone's attention, the priest appears aware of the emotional significance the news may hold for Beatriz, given her complicated feelings toward the general. Upon hearing this, Beatriz becomes visibly attentive and decides to go outside to see what is happening. The priest's announcement subtly places him once again in the role of an intermediary between Beatriz and Reyes, as his words unintentionally bring their unresolved romantic connection back into focus during an important moment in her wedding."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        }
+      ],
+      "uuid": "802b176d-bdc3-4d39-b2de-ee59bfe7644d"
+    },
+    {
+      "start_time": 5646,
+      "end_time": 5666,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A long shot captures a group of people gathered outside, including Mr. Roberts, Don Carlos Peñafiel, the priest, and several other wedding guests. The framing allows the group to remain visible as Beatriz approaches to say her goodbyes before leaving with General Reyes. The priest's expression appears particularly stoic as he observes the situation unfolding, suggesting a quiet awareness of the unexpected turn of events. His presence is significant given his close relationship with both Beatriz and Reyes, as well as his earlier involvement in their personal and romantic conflict. The scene marks an important turning point in the narrative, as Beatriz's decision to leave with Reyes brings the romantic conflict to a resolution."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        }
+      ],
+      "uuid": "09d99e43-6bbf-4385-adce-e3c4c48c4ae9"
+    }
+  ],
   "set": "Default",
   "event_id": "9e4a808a-4251-41cd-af2f-5bc3e3bbd52e",
   "source_id": "5eda3075-bcbb-4ead-9bc9-215d1e137593"
