@@ -1,5 +1,1624 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 1135,
+      "end_time": 1241,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A member of the Indigenous community demonstrates rejection and discrimination toward María Candelaria by throwing a rock at her house window. The rock strikes an image of the Virgin of Guadalupe inside María Candelaria's home, causing it to fall and break its glass frame. This is the first scene in which religion is explicitly introduced in the film. The scene is accompanied by dramatic non-diegetic music, which intensifies the emotional tension and emphasizes the hostility and violence directed toward María Candelaria. The destruction of the religious image also symbolically reinforces the community's rejection of her, suggesting that even her faith and personal beliefs cannot protect her from their prejudice."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Significant Scene",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Virgin of Guadalupe",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Icon",
+          "category": "Religious Imagery"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "621678a7-1df4-4f99-a206-652696d63c62"
+    },
+    {
+      "start_time": 1143,
+      "end_time": 1146,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A high-angle shot frames María Candelaria's devotional icon of the Virgin of Guadalupe, marking the Virgin's first explicit appearance in the film. The icon has been broken by a rock thrown through the window, an act of hostility directed at María Candelaria because of her mother's reputation as a sex worker. This reflects the community's prejudice and the social stigma María Candelaria inherits despite having done nothing herself. Nevertheless, the presence of the devotional image, even in its damaged state, emphasizes María Candelaria's deep religious devotion and the importance of the Virgin of Guadalupe as a source of spiritual comfort and protection in her life."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Virgin of Guadalupe",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Icon",
+          "category": "Religious Imagery"
+        }
+      ],
+      "uuid": "ba80a009-bd3f-480e-a505-8b708b794af2"
+    },
+    {
+      "start_time": 1148,
+      "end_time": 1155,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal medium close-up frames María Candelaria looking distressed as she picks up the damaged icon of the Virgin of Guadalupe, uttering \"my Virgencita\" (\"my little Virgin\"). Her affectionate use of the diminutive conveys an intimate and tender relationship with the Virgin, emphasizing her deep Catholic devotion. Despite the hostility directed toward her, María Candelaria continues to turn to the Virgin as a source of spiritual comfort and protection."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Virgin of Guadalupe",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Icon",
+          "category": "Religious Imagery"
+        }
+      ],
+      "uuid": "891a40f2-c74d-41e2-97bb-58ddfd8d8714"
+    },
+    {
+      "start_time": 1155,
+      "end_time": 1162,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "An horizontal medium close-up shows María Candelaria kissing the damaged icon of the Virgin of Guadalupe, demonstrating her deep religious devotion. The gesture reflects a common Catholic practice of kissing sacred images as an expression of reverence, affection, and veneration toward the holy figure represented. By kissing the damaged icon, María Candelaria emphasizes the importance of the Virgin in her spiritual life and the intimacy of her relationship with her faith. "
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Virgin of Guadalupe",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Icon",
+          "category": "Religious Imagery"
+        }
+      ],
+      "uuid": "ff0d4901-7ec9-4f7b-9948-4724d5215e2c"
+    },
+    {
+      "start_time": 1162,
+      "end_time": 1170,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "An horizontal medium close-up shows María Candelaria picking up the rock that shattered her devotional icon before looking angrily toward the outside. Although the audience does not see what she is looking at, her facial expression conveys her frustration and anger in response to the vandalism. Her reaction emphasizes the emotional significance of the damaged icon and her strong religious devotion, demonstrating how deeply the destruction of an object central to her faith affects her."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Virgin of Guadalupe",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Icon",
+          "category": "Religious Imagery"
+        }
+      ],
+      "uuid": "d6be6d57-fb4e-4a35-b2e6-614189349c68"
+    },
+    {
+      "start_time": 1226,
+      "end_time": 1241,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "An horizontal full shot shows María Candelaria pushing the Indigenous woman who threw the rock into the water after breaking her window and damaging her devotional icon of the Virgin of Guadalupe. Her physical response conveys her anger toward the vandalism and the destruction of an object central to her religious devotion. The confrontation highlights the tensions and hostility within the community, demonstrating how María Candelaria faces not only social prejudice but also personal conflict with members of her own community."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Virgin of Guadalupe",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Icon",
+          "category": "Religious Imagery"
+        }
+      ],
+      "uuid": "e32a8168-749f-41a0-8667-93c8a03cc7e4"
+    },
+    {
+      "start_time": 1315,
+      "end_time": 1324,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Don Damián, the local cacique mestizo and principal antagonist of the film, openly expresses contempt for Indigenous people, comparing them to the 'skin of Judas.' His remark invokes Judas Iscariot, the apostle traditionally identified as the betrayer of Jesus Christ, whose betrayal is recounted in all four canonical Gospels: Matthew, Mark, Luke, and John. By invoking this biblical figure, Don Damián uses Christian symbolism to portray Indigenous people as inherently treacherous, morally corrupt, and unworthy of respect."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        }
+      ],
+      "uuid": "e9be6b65-1eb2-4cf8-b36b-60de5b877f20"
+    },
+    {
+      "start_time": 1560,
+      "end_time": 1567,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "María Candelaria maintains her faith in God, trusting that He will ultimately ensure that all of her flowers are sold at the market so that she can earn enough money to repay her debt to Don Damián. Her unwavering hope reflects the importance of religious faith in her life, as she turns to God for reassurance and strength despite the hardships and uncertainty she faces."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        },
+        {
+          "tag": "Hope",
+          "category": "Religious Language"
+        }
+      ],
+      "uuid": "9f973864-2ef6-4dd2-abb8-e0b789f9bea5"
+    },
+    {
+      "start_time": 1755,
+      "end_time": 1803,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "María Candelaria drapes her rebozo over her head as she speaks, expressing her belief that the Virgin would not allow their pig to be taken away from them. The rebozo covering her head visually resembles the traditional depictions of the Virgin Mary, reinforcing the connection between María Candelaria and religious imagery. The somber non-diegetic music accompanying the scene further emphasizes the emotional weight of the moment, highlighting María Candelaria's vulnerability, devotion, and reliance on faith during times of hardship."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        },
+        {
+          "tag": "Virgin Mary",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "0bb2c136-ef77-42b5-ba4f-029d10e725d5"
+    },
+    {
+      "start_time": 1804,
+      "end_time": 1897,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Lorenzo Rafael prays in front of the church as its bells ring. This is the first scene in which the priest appears in the film. The priest is pleased to see him and asks about María Candelaria. Lorenzo explains that he has prayed to the Virgin to prevent them from losing their pig and to make it possible for him and María Candelaria to marry. The priest offers his assistance but initially does not understand why they might lose the animal. Lorenzo explains their financial debt and their hope that the pig will eventually have offspring that they can sell to earn enough money to purchase a wedding dress. Understanding their circumstances, the priest encourages Lorenzo to pray the Rosary and invites him, María Candelaria, and their pig to the blessing of the animals, hoping that the blessing will bring fertility and many offspring. The priest's compassionate response demonstrates his understanding of their poverty and his willingness to help. The celestial non-diegetic music along with the diegetic sound of the bells that accompany the scene create a heavenly and reassuring atmosphere, reinforcing the importance of faith, divine blessing, and religious compassion in the lives of María Candelaria and Lorenzo Rafael."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Key Sequence",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Bell",
+          "category": "Sound"
+        },
+        {
+          "tag": "Prayer",
+          "category": "Ritual Practice"
+        },
+        {
+          "tag": "Virgin Mary",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "89df27ae-5a4d-4f1f-a8a5-ff324fdd28bc"
+    },
+    {
+      "start_time": 1804,
+      "end_time": 198,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A long high-angle shot frames Lorenzo Rafael kneeling outside the church with his hands outstretched as he murmurs a prayer. The high-angle perspective emphasizes his vulnerability and humble position before God, momentarily placing the viewer in a position resembling God's perspective as they look down upon him. The diegetic sound of the ringing church bell, accompanied by celestial non-diegetic music, creates a heavenly and spiritual atmosphere, reinforcing the significance of prayer and Catholic faith in Lorenzo Rafael's life."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Bell",
+          "category": "Sound"
+        },
+        {
+          "tag": "Prayer",
+          "category": "Ritual Practice"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "9102c8d8-0473-4012-9fa5-e1e9dffbeddb"
+    },
+    {
+      "start_time": 1818,
+      "end_time": 1841,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This marks the priest's first appearance in the film. The conversation is presented through a low-angle shot of the priest, a high-angle shot of Lorenzo Rafael, and a horizontal long shot showing Lorenzo remaining on his knees even while speaking to the priest. The contrasting camera angles emphasize the difference in their authority and status, portraying the priest as a figure of religious authority and Lorenzo as a humble supplicant. Despite their shared physical space, the priest holds a higher position within the Catholic hierarchy, which is reinforced by his offer to help Lorenzo and his invitation to have the couple's pig blessed. This interaction illustrates the priest's role as a spiritual guide and intermediary between the faithful and God, particularly for those experiencing hardship. The non-diegetic music is celestial."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "5db98056-2405-4cf1-8bee-17d9947c7a95"
+    },
+    {
+      "start_time": 1826,
+      "end_time": 1835,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal long shot frames Lorenzo Rafael kneeling before the priest, who stands while listening to Lorenzo explain that he has come to pray to the Virgin for her help and intercession. In Catholicism, intercession refers to the practice of asking the Virgin Mary to pray to God on behalf of the faithful. Catholics believe that the Virgin can intercede for those seeking divine assistance, making her an important figure of devotion and spiritual guidance. Lorenzo's prayer demonstrates his reliance on the Virgin and his hope that she will intercede on behalf of María Candelaria and him during their financial and personal hardships."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        },
+        {
+          "tag": "Virgin Mary",
+          "category": "Marian Devotion"
+        }
+      ],
+      "uuid": "be7ba495-2aa5-468a-8578-783e4ae025e6"
+    },
+    {
+      "start_time": 1836,
+      "end_time": 1840,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A low-angle close-up frames the priest as he offers to help Lorenzo Rafael, with the church looming in the background. The low-angle perspective emphasizes the priest's religious authority and elevated position within the Catholic Church, while the church's prominent presence reinforces his connection to the institution. His willingness to assist Lorenzo demonstrates the Church's role as a source of spiritual guidance and compassion for those experiencing poverty and hardship."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        }
+      ],
+      "uuid": "41df9153-5960-4970-b5d6-20f39dbbfb72"
+    },
+    {
+      "start_time": 2076,
+      "end_time": 2140,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal medium shot captures Lorenzo Rafael telling María Candelaria that he went to the church feeling sad but left feeling reassured after the priest spoke kindly to him, asked about her, and extended an invitation to them. María Candelaria is surprised that the priest specifically asked for her, but Lorenzo explains that the priest has his reasons. Delighted by the invitation, she expresses renewed hope and excitement at the possibility of finally experiencing acceptance within their community. The scene highlights the couple's continued reliance on Catholic faith as a source of hope and reassurance, while the priest's invitation represents a possibility of belonging in a community that has otherwise treated María Candelaria with hostility and discrimination."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Hope",
+          "category": "Religious Language"
+        }
+      ],
+      "uuid": "d60b3257-6ea4-466b-b465-be5af9c6dd40"
+    },
+    {
+      "start_time": 2341,
+      "end_time": 2751,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "María Candelaria and Lorenzo Rafael attend the blessing of the animals at the priest's invitation, hoping their pig will produce enough offspring to sell so they can pay off their debt and eventually marry. The diegetic sound of the church bells accompanies joyful non-diegetic music, characterized by energetic drums and a high-pitched, whistle-like melody, creating a celebratory atmosphere. A high-angle shot captures the church in the background while revealing the enormous crowd gathered for the occasion, emphasizing the importance of Catholicism within the community. However, when María Candelaria is recognized, the joyful music abruptly stops, although the bells continue ringing. The community begins to verbally attack and ostracize her, accompanied by darker, more dramatic music that reflects the hostility surrounding her presence. The music stops entirely when the priest intervenes, reprimanding the crowd and reminding them that everyone is a sinner and should not judge others. He declares that the church is the house of God and that offending another person within it is like spitting in holy water. His condemnation of the community's behavior presents the priest and the Catholic Church as sources of moral guidance and compassion. His intervention demonstrates the priest's role as a mediator between the individual and the community, emphasizing the Church's potential to challenge social prejudice."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Key Sequence",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Ritual",
+          "category": "Ritual Practice"
+        },
+        {
+          "tag": "Bell",
+          "category": "Sound"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "6aca53db-db87-44a0-9766-a74071360801"
+    },
+    {
+      "start_time": 2341,
+      "end_time": 2349,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A low-angle close-up frames the church bell as it rings, emphasizing its presence and religious significance within the community. The diegetic sound of the bell serves as a call to the townspeople, signaling the beginning of the blessing of the animals and inviting the community to gather at the church. The bell's ringing reinforces the central role of Catholicism in communal life, as religious traditions and rituals bring members of the community together. Its prominent sound also establishes a sense of anticipation for the upcoming blessing, highlighting the importance of faith and collective religious participation in the lives of the townspeople."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Bell",
+          "category": "Sound"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "c2e16117-2bd6-4b01-b3b1-5ee2fee58567"
+    },
+    {
+      "start_time": 2383,
+      "end_time": 2395,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Lorenzo Rafael speaks affectionately to the pig, telling it that they are taking it to the priest to receive a blessing. María Candelaria also speaks directly to the pig, expressing her hope that the blessing will allow it to grow and produce many offspring so they can eventually sell them, pay off their debt, and get married. Their conversation highlights the importance of the pig to the couple's future, as it represents their main hope of overcoming their financial difficulties. The couple's reliance on the animal's fertility and the priest's blessing demonstrates how Catholic faith and religious traditions are intertwined with their everyday struggles, providing them with hope for a better future together."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        }
+      ],
+      "uuid": "ebb64c77-2349-4675-8bec-efa3d6fb6ebf"
+    },
+    {
+      "start_time": 2415,
+      "end_time": 2425,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A high-angle long shot captures the procession of community members approaching the church, emphasizing the large gathering and the importance of the religious celebration. The church remains visible in the background, reinforcing its central role within the community and the significance of Catholicism in their everyday lives. The diegetic sound of the church bells ringing is accompanied by cheerful non-diegetic music, creating a joyful and festive atmosphere that reflects the excitement surrounding the blessing of the animals. The combination of the elevated camera angle and celebratory soundtrack emphasizes the communal nature of the religious tradition, presenting the blessing as an important moment of collective faith and participation."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Bell",
+          "category": "Sound"
+        },
+        {
+          "tag": "Procession",
+          "category": "Ritual Practice"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "e6950d0a-0167-4734-ade8-37a394e15aa6"
+    },
+    {
+      "start_time": 2413,
+      "end_time": 2472,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The procession continues with the same cheerful non-diegetic music and the diegetic sound of the church bells ringing. The cinematography alternates between high-angle long shots of the procession and horizontal medium-long shots of community members walking alongside their animals. The high-angle shots emphasize the enormous size of the gathering and the remarkable number and variety of animals being brought for the blessing, while the horizontal shots provide a closer view of the townspeople accompanied by their livestock and pets. The abundance of animals highlights the agricultural and rural character of the community, while the consistent music and ringing bells create a festive atmosphere that emphasizes the importance of Catholic traditions and collective religious participation."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Bell",
+          "category": "Sound"
+        },
+        {
+          "tag": "Procession",
+          "category": "Ritual Practice"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "64eec5d1-1e3f-455c-ab16-05bb6dfc2ed1"
+    },
+    {
+      "start_time": 2471,
+      "end_time": 2489,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal shot captures an Indigenous woman confronting the crowd near the church steps, with a cross visible in the background. This is the first appearance of the cross in the film, introducing an important religious symbol within the setting of the blessing. The woman openly questions why María Candelaria has been allowed to attend, while María Candelaria and Lorenzo Rafael appear visibly worried and intimidated by the confrontation. The presence of the cross provides a religious backdrop to the hostility directed toward the couple, creating a contrast between Christian values of compassion and acceptance and the community's judgment and prejudice toward María Candelaria."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Cross",
+          "category": "Sacred Objects"
+        }
+      ],
+      "uuid": "07d16b92-19ef-4741-a696-de4732336a92"
+    },
+    {
+      "start_time": 2507,
+      "end_time": 2607,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal long shot captures the priest emerging from the church and positioning himself between María Candelaria and Lorenzo Rafael as he addresses the hostile community. He then asks María Candelaria to approach him, followed by a horizontal close-up of her face that emphasizes her worry and vulnerability. An horizontal medium shot frames the priest standing on the church steps, with María Candelaria positioned beside him and the cross prominently visible in the background. Although they stand next to each other, the priest's elevated position on the steps visually reinforces his religious authority and higher status within the community. He publicly defends María Candelaria, reminding the crowd that they are sinners as well and that judgment belongs to God, while emphasizing that a mother deserves respect regardless of her circumstances. The cross reinforces the theological significance of his message, symbolizing Christ's sacrifice, forgiveness, and redemption, while emphasizing the Christian responsibility to show compassion rather than condemn others. His defense challenges the community's prejudice and the stigma surrounding María Candelaria's mother's reputation as a prostitute. Finally, a high-angle close-up captures María Candelaria kissing the priest's hand and thanking him, conveying her gratitude and reinforcing his role as a compassionate religious protector and mediator."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Significant Scene",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Cross",
+          "category": "Sacred Objects"
+        }
+      ],
+      "uuid": "c2395dd6-8fd8-4e7d-806a-9eb454bba697"
+    },
+    {
+      "start_time": 2615,
+      "end_time": 2675,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal medium close-up frames María Candelaria standing beside the priest as he prepares to perform the blessing of the animals. However, just as the religious ritual is about to take place, Don Damián arrives, causing the animals to become agitated and disrupting the blessing. The interruption creates a sudden shift in the atmosphere, replacing the previous sense of religious reassurance with disorder and tension. The disruption also introduces Don Damián as a source of conflict, contrasting the priest's compassionate intentions with the hostility and prejudice that continue to threaten María Candelaria and Lorenzo Rafael. The interrupted blessing further delays the couple's hopes of receiving divine assistance for their future."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Blessing",
+          "category": "Ritual Practice"
+        }
+      ],
+      "uuid": "67e5ee6e-78fe-4a70-a7aa-6c17e2757908"
+    },
+    {
+      "start_time": 2675,
+      "end_time": 2745,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A series of horizontal medium-long shots, interspersed with close-ups of the characters, captures Don Damián arriving to reclaim the pig because María Candelaria and Lorenzo Rafael have failed to repay their debt. The priest immediately intervenes, refusing to let Don Damián take the animal and insisting that he will personally pay the debt as soon as he is able so that Don Damián can leave and sleep peacefully. He then sends María Candelaria and Lorenzo Rafael away, telling them to go with God. The priest's willingness to assume their financial burden demonstrates his compassion and commitment to helping those experiencing poverty. His intervention also contrasts his Christian values of charity and generosity with Don Damián's exploitation of the couple's vulnerable financial circumstances."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        }
+      ],
+      "uuid": "698eb848-d7ba-49d4-b71c-1a415cf3393d"
+    },
+    {
+      "start_time": 2887,
+      "end_time": 2894,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal medium shot frames Lorenzo Rafael and María Candelaria together after the events at the church. María Candelaria tells Lorenzo to take care of himself while making the sign of the cross over him as a gesture of blessing and protection. This Catholic gesture reflects her religious devotion and belief in divine protection, particularly following the couple's difficult experience during the blessing of the animals. Her actions also demonstrate her affection and concern for Lorenzo, as she invokes God's protection over him. The moment highlights how Catholic rituals are deeply integrated into their everyday lives and serve as expressions of love, faith, and care."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Blessing",
+          "category": "Ritual Practice"
+        },
+        {
+          "tag": "Sign of the Cross",
+          "category": "Ritual Practice"
+        }
+      ],
+      "uuid": "98a4649e-7f3d-42f3-8e10-7e64458b3c73"
+    },
+    {
+      "start_time": 3193,
+      "end_time": 3201,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A close-up captures Lorenzo Rafael as he swears to the Virgin Mary that he only intends to visit Don Damián to ask him for medicine because María Candelaria is ill. His promise demonstrates his concern for María Candelaria's health and his desperation to obtain help despite his strained relationship with Don Damián. By making this promise to the Virgin, Lorenzo invokes her as a sacred witness to his intentions, reflecting the importance of Catholic devotion and religious accountability in his life. The moment highlights how faith remains central to Lorenzo's decisions, particularly when he is faced with difficult circumstances and limited options."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Virgin Mary",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        }
+      ],
+      "uuid": "9eeb4a85-ae80-4ec7-8c51-eb323ed860ac"
+    },
+    {
+      "start_time": 3528,
+      "end_time": 3555,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A high-angle close-up captures María Candelaria as she lies sick and begins speaking in her sleep while experiencing a nightmare. She expresses her fear of having their pig taken away and pleads with God to help her and the community, particularly those suffering from a lack of water in her dream. Her words reveal the extent of her worries, as her personal hardships become intertwined with the imagined struggles of the wider community. The high-angle perspective emphasizes her vulnerability and helplessness, visually reinforcing her physical and emotional suffering. Her appeal to God demonstrates her deep Catholic faith and reliance on divine intervention during times of hardship. The moment also highlights María Candelaria's compassionate nature, as even in her distress, she expresses concern for the well-being of others."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        }
+      ],
+      "uuid": "b0a3186b-aa8f-4b59-aefb-8afae8ec4c02"
+    },
+    {
+      "start_time": 3871,
+      "end_time": 3916,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium close-up captures Lorenzo Rafael lighting a candle and standing before a clearly visible, small devotional icon of the Virgin of Guadalupe, the Mexican Marian figure. He then looks toward María Candelaria, shown in a high-angle close-up, and desperately asks the Virgin for her intercession, offering his own life in exchange for María Candelaria's recovery. He expresses that she is all he has and pleads for her to be cured. His desperate appeal demonstrates the depth of his love and devotion, while reflecting the Catholic belief in the Virgin Mary's ability to intercede on behalf of the faithful. The candle and devotional image emphasize the importance of personal religious devotion, presenting faith as Lorenzo's greatest source of hope during María Candelaria's illness."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Virgin of Guadalupe",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Icon",
+          "category": "Religious Imagery"
+        },
+        {
+          "tag": "Candle",
+          "category": "Sacred Objects"
+        },
+        {
+          "tag": "Prayer",
+          "category": "Ritual Practice"
+        },
+        {
+          "tag": "Devotion",
+          "category": "Ritual Practice"
+        }
+      ],
+      "uuid": "f6d0c576-1d51-4dc2-938e-615dc757e614"
+    },
+    {
+      "start_time": 3966,
+      "end_time": 4003,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A series of mostly medium-long shots, interspersed with close-ups, captures the doctor and the huesera arriving to treat María Candelaria. The doctor is occasionally framed through high-angle shots, while the huesera is shown through low-angle shots, creating a visual contrast between the two figures and their approaches to healing. The huesera tells Lorenzo Rafael that she is not responsible for his salvation and points toward the visible image of the Virgin, reminding him that the Virgin is the one who protects and judges him. She defends her healing abilities by stating that she has cured the village's sick through God's mercy, while the doctor dismisses her as a mere bonesetter. Their disagreement highlights the tension between traditional Indigenous healing practices and Western medicine, revealing the different perspectives on healing and medical authority within the community."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Virgin of Guadalupe",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Icon",
+          "category": "Religious Imagery"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        }
+      ],
+      "uuid": "ce35ca36-d346-47d2-aec3-fda0763a6b04"
+    },
+    {
+      "start_time": 4078,
+      "end_time": 4201,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The scene begins with a long shot of the church entrance, where María Candelaria and Lorenzo Rafael appear small in comparison to the imposing architecture. This emphasizes the church’s religious and communal importance in their lives and the role of faith in their relationship. The camera then shifts to a medium close-up of the priest, María Candelaria, and Lorenzo Rafael celebrating the Sacrament of Holy Matrimony. María Candelaria’s joyful expression reflects her long-awaited desire to marry Lorenzo and their hope for a blessed future together.However, their happiness is interrupted when Don Damián orders Lorenzo’s arrest for allegedly stealing the wedding dress and medicine. The scene alternates between a medium long shot of the confrontation and close-ups of the characters’ reactions. A slightly low-angle close-up of Lorenzo emphasizes his distress, while a medium close-up of María Candelaria captures her desperation as she pleads for him not to be taken away. Despite Lorenzo admitting to stealing but denying the theft of money, he is arrested, leaving María Candelaria devastated. Don Damián’s interruption demonstrates his abuse of social and economic power, contrasting with the priest’s compassion and defense of the couple. Ultimately, the scene contrasts the hope and happiness associated with marriage against the systemic prejudice and oppression faced by the Indigenous couple, showing how social injustice threatens their love and future together."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Significant Scene",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Wedding",
+          "category": "Ritual Practice"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        },
+        {
+          "tag": "Ritual",
+          "category": "Ritual Practice"
+        }
+      ],
+      "uuid": "e27a8068-c8a5-46ca-8daf-38aa41757d66"
+    },
+    {
+      "start_time": 4078,
+      "end_time": 4085,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A long shot frames the church, with María Candelaria and Lorenzo Rafael barely visible as they stand in front of its entrance. The distant framing emphasizes the imposing presence of the church in relation to the couple, making them appear small within the architectural space. This composition highlights the church's significance as a religious and communal institution in their lives, while also suggesting the importance of faith in their relationship. "
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        }
+      ],
+      "uuid": "fa31bbb1-81a6-4858-82ed-0f70852066e8"
+    },
+    {
+      "start_time": 4085,
+      "end_time": 4090,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium close-up frames the priest, María Candelaria, and Lorenzo Rafael as they celebrate the Sacrament of Holy Matrimony, with María Candelaria displaying a joyful expression. In Catholic teaching, Matrimony is one of the Seven Sacraments, understood as a sacred and lifelong covenant between a husband and wife, through which their union is blessed by God. According to the Catechism of the Catholic Church (1601), marriage is ordered toward the well-being of the spouses and the procreation and education of children. Furthermore, the sacrament provides the couple with divine grace to strengthen their love, unity, and commitment to one another (CCC 1641). María Candelaria's happiness therefore reflects the fulfillment of her long-held desire to marry Lorenzo Rafael, transforming their relationship into a religiously recognized and spiritually blessed union. The scene emphasizes the importance of Catholic faith and marriage as sources of hope, stability, and divine blessing in the couple's lives."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        },
+        {
+          "tag": "Wedding",
+          "category": "Ritual Practice"
+        }
+      ],
+      "uuid": "b7460737-1e83-4cbb-9060-de38a6e4deb0"
+    },
+    {
+      "start_time": 4090,
+      "end_time": 4201,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium horizontal long shot captures Don Damián interrupting María Candelaria and Lorenzo Rafael's wedding by ordering Lorenzo's arrest for allegedly stealing the wedding dress María Candelaria is wearing and the medicine. The priest initially intervenes in their defense, emphasizing the inappropriateness of interrupting the Sacrament of Matrimony. The scene alternates between the medium horizontal long shot and closer framings of the characters' emotional reactions. A slightly low-angle close-up of Lorenzo Rafael appears first, emphasizing his distressed expression as he faces Don Damián's accusations. This is followed by a medium close-up of María Candelaria, with Don Damián and the priest also visible as she desperately pleads for Lorenzo not to be taken away. Lorenzo admits to stealing but denies having stolen any money. Despite their explanations, he is taken away, leaving María Candelaria devastated and in tears. As Lorenzo is led away, the priest attempts to comfort María Candelaria and guides her toward the church. The alternation between the wider shot and the closer framings emphasizes the contrast between the public interruption of the wedding and the couple's deeply personal emotional distress. The slightly low-angle close-up of Lorenzo Rafael draws attention to his vulnerability, while María Candelaria's pleading expression conveys her desperation and helplessness. Don Damián's interruption of the wedding exposes his abuse of social and economic power, demonstrating his willingness to disregard even the sanctity of a religious ceremony to assert his authority over the Indigenous couple. The contrast between the priest's defense of the couple and Don Damián's hostility further emphasizes the conflict between religious compassion and the social oppression imposed by the local mestizo elite. The interruption ultimately shatters María Candelaria and Lorenzo Rafael's long-awaited moment of marital happiness, highlighting the vulnerability of their relationship in the face of systemic prejudice and injustice."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Cross",
+          "category": "Sacred Objects"
+        },
+        {
+          "tag": "Wedding",
+          "category": "Ritual Practice"
+        }
+      ],
+      "uuid": "c60e5676-81f4-4b60-b26f-3a55b55e3c11"
+    },
+    {
+      "start_time": 4201,
+      "end_time": 4385,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The church sequence begins with a long shot of María Candelaria and Lorenzo Rafael standing at the entrance, emphasizing the imposing presence of the church as a place of religious refuge and spiritual guidance. Inside, the couple celebrates the Sacrament of Holy Matrimony, fulfilling their long-held desire to have their union blessed by God. However, their happiness is abruptly interrupted by Don Damián, who orders Lorenzo's arrest for allegedly stealing the wedding dress and medicine. The priest initially defends the couple, while María Candelaria desperately pleads for Lorenzo not to be taken away. The alternation between wider shots and closer framings of their distressed expressions emphasizes their emotional vulnerability and Don Damián's abuse of social power. After Lorenzo is taken away, the priest attempts to comfort María Candelaria and guides her further into the church, where she turns to the Virgin for assistance. She initially expresses frustration with Our Lady of Sorrows, questioning why she has not alleviated their suffering. The high-angle framing emphasizes her vulnerability, while the somber non-diegetic music intensifies her emotional distress. Nevertheless, María Candelaria clarifies that she does not wish to hurt the Virgin and continues praying, acknowledging her own insignificance while asking only to be heard. Her eventual apology to the priest reinforces that, despite moments of frustration and apparent doubt, she has not abandoned her Catholic faith. The sequence ultimately explores the relationship between religious devotion and human suffering, demonstrating how María Candelaria continues to seek divine comfort and protection even when confronted with profound injustice and hardship."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Key Sequence",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Prayer",
+          "category": "Ritual Practice"
+        },
+        {
+          "tag": "Devotion",
+          "category": "Ritual Practice"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "16f4f089-3268-4be8-923d-e74041b8518a"
+    },
+    {
+      "start_time": 4206,
+      "end_time": 4215,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium horizontal long shot frames María Candelaria crying as she walks behind the priest inside the church. In the background, a statue of what appears to be Saint Francis of Assisi is visible, identifiable by the presence of a dove. Saint Francis of Assisi (1181–1226) was an Italian Catholic friar known for his devotion to poverty, humility, and all living creatures. He is traditionally regarded as the patron saint of animals and ecology because of his belief in the spiritual interconnectedness of all God's creation. His presence in the background is particularly significant given the couple's earlier concerns about their pig and their participation in the blessing of the animals. The statue thus reinforces the film's recurring association between Catholic faith, divine protection, and compassion toward all living beings. Meanwhile, María Candelaria's visible distress contrasts with the religious imagery surrounding her, emphasizing the emotional suffering she experiences despite seeking comfort within the church. The somber non-diegetic music further reinforces the atmosphere of grief, emphasizing her suffering and the contrast between the spiritual comfort offered by the priest and the injustice she continues to experience."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Saint",
+          "category": "Religious Imagery"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Statue",
+          "category": "Religious Imagery"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "1b8bd2d1-c300-425c-a513-43f1a1f44f6a"
+    },
+    {
+      "start_time": 4211,
+      "end_time": 4241,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium horizontal long shot captures María Candelaria walking toward the altar before sitting on the church steps, where the priest attempts to comfort her. María Candelaria expresses her despair by saying that she can no longer bear her cross, symbolizing the immense suffering and hardships she has endured. From a Catholic theological perspective, the cross represents suffering, sacrifice, and the burden of human struggles, while also reflecting Christ’s suffering and sacrifice. Her statement suggests that her hardships have become overwhelming, challenging her ability to maintain hope and faith. The priest’s presence represents spiritual guidance, compassion, and the Church’s role in offering comfort to those experiencing suffering. A low-angle close-up frames the priest, emphasizing his position as a religious figure, while a high-angle close-up of María Candelaria highlights her emotional vulnerability and despair. The somber non-diegetic music further reinforces the atmosphere of grief, emphasizing her suffering and the contrast between the spiritual comfort offered by the priest and the injustice she continues to experience."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "c91c1adc-16b4-40a7-94dc-46df264e8bc3"
+    },
+    {
+      "start_time": 4241,
+      "end_time": 4276,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A high-angle shot frames María Candelaria crying as she addresses the statue of Our Lady of Sorrows, calling her “hard on us” and “bad” for not having done anything to alleviate their suffering. Our Lady of Sorrows, also known as Mater Dolorosa, is a Catholic devotion to the Virgin Mary that emphasizes her profound sorrow, particularly in witnessing the crucifixion and death of her son, Jesus Christ. Traditionally represented with a sorrowful expression and a heart pierced by seven swords, the image symbolizes Mary's maternal grief, compassion, and participation in Christ's suffering. María Candelaria's desperate words reveal her growing frustration with the Virgin, whom she has consistently regarded as a source of spiritual comfort and protection. Nevertheless, her decision to address the statue and appeal to the Virgin demonstrates that she continues to seek divine assistance despite her feelings of disappointment. The high-angle framing emphasizes María Candelaria's vulnerability and powerlessness, visually presenting her as a figure overwhelmed by circumstances beyond her control. The non-diegetic music initially adopts a somber tone before becoming more striking and dramatic, intensifying the emotional weight of her appeal. The scene thus illustrates the complexities of religious devotion, demonstrating how faith can persist even when believers experience suffering, frustration, and the apparent absence of divine intervention."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Virgin Mary",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Statue",
+          "category": "Religious Imagery"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "0b284a02-20d3-4e84-b822-89d82b0ec118"
+    },
+    {
+      "start_time": 4275,
+      "end_time": 4296,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium two-shot frames the priest and María Candelaria, with approximately half of their bodies visible. The priest intervenes upon hearing María Candelaria's accusations against the Virgin, telling her that she cannot speak in such a manner because she is hurting her. His response reflects his role as a religious guide who seeks to preserve María Candelaria's devotion and reverence toward the Virgin. The horizontal framing presents their interaction from a relatively neutral perspective, emphasizing their direct exchange and the priest's attempt to guide her through her moment of spiritual distress. Rather than abandoning her faith, María Candelaria's emotional outburst reveals the difficulties of maintaining religious devotion while experiencing profound suffering."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Statue",
+          "category": "Religious Imagery"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Virgin Mary",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        }
+      ],
+      "uuid": "f00126b4-0841-4d09-a379-509b030943c2"
+    },
+    {
+      "start_time": 4295,
+      "end_time": 4348,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The exchange alternates between a slightly low-angle close-up of the Virgin Mary and a slightly high-angle close-up of María Candelaria as she explains that she does not wish to hurt the Virgin but is simply desperate because of the suffering she and Lorenzo Rafael are experiencing. The contrasting camera angles establish a visual relationship between the Virgin and María Candelaria, emphasizing the latter's vulnerability in comparison to the sacred figure to whom she appeals. The scene then returns to a high-angle shot, in which the statue of the Virgin, the priest, and María Candelaria are visible, with María Candelaria kneeling before the statue. The composition emphasizes her humble and vulnerable position as she continues seeking divine assistance. Another slightly low-angle close-up of the Virgin is followed by a slightly high-angle close-up of María Candelaria praying and apologizing, acknowledging that the Virgin is constantly occupied with caring for everyone and describing herself as small before asking only that her prayers be heard. In Catholic tradition, praying to saints involves asking them to intercede with God on behalf of the faithful rather than worshipping them, as worship is reserved for God alone. The Virgin Mary holds a particularly important position in this tradition as the mother of Jesus and a maternal intercessor. María Candelaria's words therefore convey both humility and an awareness of the Virgin's spiritual importance, while her continued appeal demonstrates that she has not abandoned her faith despite her frustration and desperation. Rather, she continues to seek the Virgin's maternal protection and compassion, revealing the deeply personal relationship she maintains with her faith even in moments of profound suffering."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Virgin Mary",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Statue",
+          "category": "Religious Imagery"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        },
+        {
+          "tag": "Prayer",
+          "category": "Ritual Practice"
+        },
+        {
+          "tag": "Devotion",
+          "category": "Ritual Practice"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        }
+      ],
+      "uuid": "b432d4c5-e48f-4226-963a-5ff9879a20b5"
+    },
+    {
+      "start_time": 4348,
+      "end_time": 4385,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The church sequence concludes with a horizontal medium long shot framing the full bodies of María Candelaria and the priest, while also revealing the altar and its crucifix in the background. María Candelaria asks the priest to forgive her, explaining that she is simply suffering and has maintained her devotion to the Virgin for a long time. Her apology demonstrates that, despite her moment of frustration and desperation, she remains deeply committed to her Catholic faith and feels remorse for having spoken disrespectfully toward the Virgin. The visibility of the altar and crucifix reinforces the religious setting and places her emotional struggle within the broader context of her faith. The scene ultimately emphasizes the tension between human suffering and religious devotion, showing that María Candelaria's expressions of doubt and frustration do not signify a rejection of her beliefs, but rather reflect her desperate desire for divine comfort and assistance."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Virgin Mary",
+          "category": "Marian Devotion"
+        },
+        {
+          "tag": "Statue",
+          "category": "Religious Imagery"
+        },
+        {
+          "tag": "Devotion",
+          "category": "Ritual Practice"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Crucifix",
+          "category": "Sacred Objects"
+        },
+        {
+          "tag": "Candle",
+          "category": "Sacred Objects"
+        }
+      ],
+      "uuid": "0ca99f16-82e3-4f91-a986-98e9f5843b39"
+    },
+    {
+      "start_time": 4654,
+      "end_time": 4722,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The scene is primarily composed of horizontal medium shots framing the priest, the painter, and the judge as they discuss Lorenzo Rafael's situation. The priest and the painter attempt to secure Lorenzo's release, but the priest is unable to provide the necessary money for bail. Nevertheless, they manage to arrange a visitation for María Candelaria. Occasional close-ups of María Candelaria's expressions emphasize her anxiety and hope as she awaits the possibility of seeing Lorenzo. The scene highlights the priest's and painter's willingness to assist the couple despite their limited ability to challenge the institutional and economic barriers that keep Lorenzo imprisoned."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        }
+      ],
+      "uuid": "319a03cf-fd84-4209-a96b-3ccf1a861d84"
+    },
+    {
+      "start_time": 4803,
+      "end_time": 4818,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A slightly low-angle close-up frames Lorenzo Rafael behind the prison bars on the left and María Candelaria on the right. The scene captures María Candelaria visiting him in prison, where the two express their love for one another and reaffirm their intention to complete their marriage ceremony with the priest once he is released. Their reference to the priest highlights the importance of his religious authority in solemnizing their union, presenting marriage as both an expression of love and a sacred commitment. The prison bars visually emphasize the physical separation imposed upon the couple, contrasting with the emotional closeness and devotion they continue to share. Their exchange highlights the strength of their love and their determination to remain committed to one another despite the obstacles they face."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        }
+      ],
+      "uuid": "4dd50276-0f8a-4218-8443-56294e2f6386"
+    },
+    {
+      "start_time": 4833,
+      "end_time": 5044,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The sequence is primarily composed of medium shots featuring the painter, María Candelaria, Lorenzo Rafael, and the priest. It begins with a shot of the priest and the painter walking through the prison. Although most of the sequence relies on medium shots, close-ups of Lorenzo Rafael emphasize his reactions during the conversation. The painter expresses his desire to paint María Candelaria, an idea that the priest considers acceptable. After María Candelaria leaves, the painter attempts to convince Lorenzo Rafael to allow him to paint her. Lorenzo Rafael eventually agrees, partly because of his respect for the priest and the priest's approval of the proposal. This exchange highlights the influence of the priest's religious authority and the trust Lorenzo Rafael places in him, as his approval helps persuade Lorenzo Rafael to accept the painter's request."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        }
+      ],
+      "uuid": "711284ee-66ff-47be-88de-56e830801b64"
+    },
+    {
+      "start_time": 5222,
+      "end_time": 44829,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium horizontal close-up frames an Indigenous woman from María Candelaria's community as she looks at the painting, mistakenly believing that María Candelaria posed nude for it. Her shocked reaction is emphasized when she exclaims, \"The Virgin of Guadalupe!\" expressing her disbelief and outrage at what she perceives as María Candelaria's scandalous behavior. Her invocation of the Virgin of Guadalupe, a deeply revered religious figure in Mexican Catholicism, highlights the perceived contradiction between María Candelaria's alleged actions and the community's religious and moral values. This reaction reinforces the religious expectations placed upon women within the community and foreshadows the severe judgment María Candelaria will face."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Religious Language",
+          "category": "Religious Language"
+        }
+      ],
+      "uuid": "b5092281-94e5-4b71-ae6d-7423f2417cee"
+    },
+    {
+      "start_time": 5607,
+      "end_time": 5610,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A medium close-up frames the priest as he leaves what appears to be his home and notices the approaching mob. His worried expression conveys his concern as he witnesses the growing hostility directed toward María Candelaria. His reaction reflects his awareness of the danger she faces and emphasizes the contrast between his role as a religious figure who offers spiritual guidance and the community's increasingly violent judgment. The shot also highlights the priest's concern for María Candelaria while suggesting the limitations of his ability to intervene against the collective hostility."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        }
+      ],
+      "uuid": "2080cb44-dea6-460f-9626-12a229bf552b"
+    },
+    {
+      "start_time": 5617,
+      "end_time": 5628,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal long shot captures María Candelaria running from the approaching mob as she desperately searches for refuge. The entire church is visible in the frame, seemingly offering her a place of sanctuary. However, as she approaches it, she notices the mob advancing from the same direction and is forced to turn left to avoid them. María Candelaria eventually exits the frame, leaving the church visible on its own for several seconds. The composition emphasizes her desperation and lack of escape, as even the church, which has previously represented spiritual refuge and protection, cannot provide her with safety. The anxious non-diegetic sound intensifies the suspense and creates a sense of impending tragedy. The scene is particularly significant given María Candelaria's earlier reliance on the Virgin and the priest for spiritual comfort, as the church's inability to shelter her foreshadows the tragic limits of the protection she has sought through her faith."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Church",
+          "category": "Church Setting"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "397147c8-d05d-45e6-9626-1b9a977708b5"
+    },
+    {
+      "start_time": 5663,
+      "end_time": 5666,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal long shot frames María Candelaria's full body as she is stoned by the mob, with a prominent cross visible in the background, seemingly positioned above the church. The composition establishes a strong theological association between María Candelaria's suffering and the Passion of Jesus Christ. In Christian theology, the cross represents Christ's crucifixion, sacrifice, and suffering at the hands of those who condemned him, ultimately becoming a symbol of redemption and salvation. The visual prominence of the cross invites viewers to interpret María Candelaria as a Christ-like, martyr figure, as she is persecuted and condemned by her own community despite her innocence. Her stoning also evokes biblical imagery, particularly the account of the woman accused of adultery in John 8:1–11, in which Jesus challenges those without sin to cast the first stone. Although the circumstances are not identical, the connection reinforces the contrast between the cruelty and self-righteous judgment of the mob and María Candelaria's innocence. The somber, celestial non-diegetic music continues, creating a mournful and almost sacred atmosphere. Through this religious imagery, the scene transforms María Candelaria's persecution into a symbolic reenactment of Christ's suffering, condemning the hypocrisy of those who take it upon themselves to judge and punish others while emphasizing the devastating consequences of collective prejudice and injustice."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Shot",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Cross",
+          "category": "Sacred Objects"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "35c61812-9397-49cc-81dd-3cc1c0568d2f"
+    },
+    {
+      "start_time": 5737,
+      "end_time": 5752,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal medium shot captures the priest pushing through the crowd before discovering María Candelaria's lifeless body. The scene then cuts to a close-up of his face, revealing his shock and disbelief at the tragedy. His stunned expression conveys his helplessness in the face of the violence and injustice that have taken María Candelaria's life, despite his earlier attempts to protect and assist the couple. The somber, celestial non-diegetic music continues, reinforcing the mournful and almost sacred atmosphere while emphasizing the devastating outcome. The priest's reaction ultimately highlights the limitations of his religious authority and his inability to prevent the tragedy."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "7756864a-d324-4030-9110-156d34f5fc8a"
+    },
+    {
+      "start_time": 5752,
+      "end_time": 5767,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A high-angle shot, filmed from above the church, looks down on Lorenzo Rafael as he carries María Candelaria's lifeless body toward the river, passing through the crowd responsible for her death. A prominent cross is visible in the composition, introducing strong Christian symbolism into the scene. María Candelaria's tragic fate invites comparisons to martyrdom, as she becomes a victim of the hostility, prejudice, and cruelty of her own community despite her innocence. Her rejection by the townspeople also recalls the biblical passage in which Jesus declares that a prophet is not accepted in their own hometown (Luke 4:24). The elevated camera position emphasizes Lorenzo Rafael's helplessness as he carries his beloved's lifeless body through the very crowd that killed her, while the prominent cross reinforces the religious dimensions of María Candelaria's suffering. Somber, celestial non-diegetic music accompanies the scene, creating a mournful and almost sacred atmosphere that further emphasizes the tragedy and invites the viewer to interpret María Candelaria as a martyr-like figure."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Cross",
+          "category": "Sacred Objects"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "9a1bf7ae-9e1d-49e3-bee7-33097a9072f4"
+    },
+    {
+      "start_time": 5767,
+      "end_time": 5790,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A horizontal long shot frames the priest ringing the bell while, in the background, Lorenzo Rafael navigates a canoe through the canals of Xochimilco carrying María Candelaria's lifeless body. The bell is presented as a non-diegetic sound, accompanied by somber, celestial non-diegetic music that establishes a mournful and almost sacred atmosphere. The juxtaposition of the priest's actions with the tragic outcome emphasizes the limitations of his ability to protect the couple despite his efforts to help them. The combination of the bell and celestial music gives the scene a spiritual quality while reinforcing the tragedy of María Candelaria's death. Ultimately, the scene highlights the inability of religious guidance and spiritual devotion to shield María Candelaria from the social injustice and suffering that ultimately lead to her death."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Notable Moment",
+          "category": "Cinematic Structure"
+        },
+        {
+          "tag": "Priest",
+          "category": "Clerical Figure"
+        },
+        {
+          "tag": "Bell",
+          "category": "Sound"
+        },
+        {
+          "tag": "Diegetic Sound",
+          "category": "Sound"
+        },
+        {
+          "tag": "Non diegetic Sound",
+          "category": "Sound"
+        }
+      ],
+      "uuid": "851c3dbb-fa6b-41e1-82bd-62e1214cef4b"
+    }
+  ],
   "set": "Default",
   "event_id": "5a0ec49f-4b05-4077-8ea9-a344a9f909d0",
   "source_id": "540d3a7a-dcb9-4781-bfca-0a8c0e006283"
