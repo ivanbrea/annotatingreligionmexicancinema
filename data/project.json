@@ -8,9 +8,15 @@
   },
   "users": [
     {
+      "login_name": "ivanbrea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/336747699?v=4",
+      "admin": true
+    },
+    {
       "login_name": "jackDeVry",
       "avatar_url": "https://avatars.githubusercontent.com/u/181752547?v=4",
-      "admin": false
+      "admin": false,
+      "not_accepted": true
     }
   ],
   "project": {
@@ -36,6 +42,27 @@
       "tags": []
     },
     "created_at": "2026-12-04T18:30:46.383Z",
-    "updated_at": "2026-12-04T18:30:46.383Z"
-  }
+    "updated_at": "2026-12-04T18:30:46.383Z",
+    "generate_pages_site": true
+  },
+  "annotations": {},
+  "events": {},
+  "eventOrder": [],
+  "pages": {
+    "8f6032e6-6f14-4975-bdf0-edd8e4ce87be": {
+      "content": [],
+      "created_at": "2026-12-04T18:30:46.403Z",
+      "created_by": "ivanbrea",
+      "title": "Annotating Religion: An Audiovisual Corpus of Religious Representation and Spiritual Devotion in Golden Age Mexican Cinema",
+      "updated_at": "2026-12-04T18:30:46.403Z",
+      "updated_by": "ivanbrea",
+      "autogenerate": {
+        "enabled": true,
+        "type": "home"
+      }
+    }
+  },
+  "pageOrder": [
+    "8f6032e6-6f14-4975-bdf0-edd8e4ce87be"
+  ]
 }
