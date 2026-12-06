@@ -23,7 +23,7 @@
     "github_org": "ivanbrea",
     "is_private": false,
     "title": "Annotating Religion: An Audiovisual Corpus of Religious Representation and Spiritual Devotion in Golden Age Mexican Cinema",
-    "description": "This project, developed by Ivan Brea, \"Annotating Religion: An Audiovisual Corpus of Religious Representation and Spiritual Devotion in Golden Age Mexican Cinema\", develops a structured audiovisual corpus documenting the representation of religion in three films directed by Emilio Fernández during the Golden Age of Mexican Cinema. Through the systematic annotation of selected film sequences, it identifies and categorizes religious imagery, figures, practices, language and sound, alongside relevant cinematographic and audiovisual techniques. Combining descriptive and interpretative annotation, the project provides a focused resource for examining how religious elements are incorporated into cinematic narratives and visual and auditory compositions. Although limited to a selection of Fernández's films, the corpus offers a framework for the systematic study of religious representation and spiritual devotion within the broader context of Golden Age Mexican cinema.",
+    "description": "This project, developed by Ivan Brea, develops a structured audiovisual corpus documenting the representation of religion in three films directed by Emilio Fernández during the Golden Age of Mexican Cinema. Through the systematic annotation of selected film sequences, it identifies and categorizes religious imagery, figures, practices, language and sound, alongside relevant cinematographic and audiovisual techniques. Combining descriptive and interpretative annotation, the project provides a focused resource for examining how religious elements are incorporated into cinematic narratives and visual and auditory compositions. Although limited to a selection of Fernández's films, the corpus offers a framework for the systematic study of religious representation and spiritual devotion within the broader context of Golden Age Mexican cinema.",
     "language": "en",
     "slug": "annotatingreligionmexicancinema",
     "creator": "ivanbrea",
@@ -218,7 +218,7 @@
       ]
     },
     "created_at": "2026-12-04T18:30:46.383Z",
-    "updated_at": "2026-12-05T16:34:38.394Z",
+    "updated_at": "2026-12-06T14:37:18.896Z",
     "generate_pages_site": true
   },
   "annotations": {},
