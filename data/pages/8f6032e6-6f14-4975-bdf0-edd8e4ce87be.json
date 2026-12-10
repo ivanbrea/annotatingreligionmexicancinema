@@ -25,12 +25,207 @@
           "text": ""
         }
       ]
+    },
+    {
+      "type": "grid",
+      "layout": [
+        2,
+        4
+      ],
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Table of Contents",
+                  "textSize": "heading-two"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "1. About the Project"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "2. The Golden Age of Mexican Cinema: A Brief Overview"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "3. Director Profile: Emilio Fernández (1904–1986)"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "4. Film I: María Candelaria (1943)"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "5. Film II: Enamorada (1946)"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "6. Film III: Río Escondido (1947)"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "7. Further Essential Films of the Golden Age of Mexican Cinema"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "8. Selected Scholarly Bibliography: Books on the Golden Age of Mexican Cinema"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "9. Index"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The Golden Age of Mexican Cinema, which lasted approximately from 1936 to 1956, represents one of the most significant periods in Latin American film history. Over the course of these two decades, the Mexican film industry experienced unprecedented growth in production, commercial success, and international recognition, at times rivaling Hollywood in both the popularity and quality of its films. The significance of this period, however, lies not merely in the expansion and international success of the Mexican film industry, but also in the central role cinema played in the construction and consolidation of a hegemonic national cultural identity. Although a substantial body of scholarship has examined the Golden Age through a variety of critical lenses, including, but not limited to, representations of race (Mónica García Blizzard), sexuality (Sergio de la Mora), and gender (Joanne Hershfield), the representation of religion remains comparatively underexplored. This gap is particularly noteworthy given the historical and cultural significance of religion in Mexico and its potential role in shaping the identities, values, and social relations represented on screen."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "On this project website, one can find annotations in order to help close the gap. These annotations combine close readings of cinematic form and film language with an examination of the broader Mexican historical, cultural, and religious contexts in which these films were produced. Drawing on film analysis alongside an understanding of Catholic traditions and devotional practices, they seek to explore how religion is represented, experienced, and mediated through cinema. The project focuses on the work of renowned Mexican filmmaker Emilio Fernández, examining three of his most significant films: "
+                },
+                {
+                  "text": "María Candelaria",
+                  "italic": true
+                },
+                {
+                  "text": " (1943), "
+                },
+                {
+                  "text": "Enamorada",
+                  "italic": true
+                },
+                {
+                  "text": " (1946), and "
+                },
+                {
+                  "text": "Río Escondido",
+                  "italic": true
+                },
+                {
+                  "text": " (1947). Through timestamped annotations, the project draws attention to the often-overlooked presence of religion in Golden Age Mexican Cinema, considering how religious imagery, figures, practices, language and sound contribute to the films’ narratives, visual language, and broader cultural meanings."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://www.centroricardobsalinaspliego.org/media/mgyh2sm4/861.jpg",
+      "caption": "Villagers of Río Escondido gather in a religious procession, praying for rain amid a devastating drought in Río Escondido (1947).",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
     }
   ],
   "created_at": "2026-12-04T18:30:46.403Z",
   "created_by": "ivanbrea",
   "title": "Annotating Religion: An Audiovisual Corpus of Religious Representation and Spiritual Devotion in Golden Age Mexican Cinema",
-  "updated_at": "2026-12-10T16:24:13.185Z",
+  "updated_at": "2026-12-10T16:29:54.950Z",
   "updated_by": "ivanbrea",
   "autogenerate": {
     "enabled": false,
