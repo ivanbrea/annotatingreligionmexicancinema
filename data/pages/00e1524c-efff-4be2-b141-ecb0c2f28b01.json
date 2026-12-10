@@ -9,6 +9,29 @@
       ]
     },
     {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Directed by Emilio Fernández, "
+        },
+        {
+          "text": "Río Escondido",
+          "italic": true
+        },
+        {
+          "text": " is a Mexican social melodrama that follows Rosaura Salazar, a young schoolteacher sent by the Mexican president to a remote rural village to establish a school and improve the lives of its inhabitants. Upon arriving, she encounters a community suffering under the authoritarian rule of Regino Sandoval, a local cacique who controls the village's resources, including its water supply. As Rosaura confronts injustice, poverty, and the abuse of political power, the film explores the relationship between education, social responsibility, and religious devotion. Catholic imagery, religious processions, and collective prayer become particularly significant in its representation of rural Mexican life."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "event",
       "uuid": "c15ce9b5-836d-4d26-9ad7-aab67540e913",
       "includes": [
@@ -35,7 +58,7 @@
   "created_by": "ivanbrea",
   "title": "Río Escondido (1947)",
   "slug": "rio-escondido-1947",
-  "updated_at": "2026-12-10T16:54:24.767Z",
+  "updated_at": "2026-12-10T16:55:00.905Z",
   "updated_by": "ivanbrea",
   "autogenerate": {
     "enabled": false,
