@@ -180,14 +180,6 @@
       ]
     },
     {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
       "type": "image",
       "url": "https://www.centroricardobsalinaspliego.org/media/mgyh2sm4/861.jpg",
       "caption": "Villagers of Río Escondido gather in a religious procession, praying for rain amid a devastating drought in Río Escondido (1947).",
@@ -225,7 +217,7 @@
   "created_at": "2026-12-04T18:30:46.403Z",
   "created_by": "ivanbrea",
   "title": "Annotating Religion: An Audiovisual Corpus of Religious Representation and Spiritual Devotion in Golden Age Mexican Cinema",
-  "updated_at": "2026-12-10T16:29:54.950Z",
+  "updated_at": "2026-12-10T16:30:52.331Z",
   "updated_by": "ivanbrea",
   "autogenerate": {
     "enabled": false,
