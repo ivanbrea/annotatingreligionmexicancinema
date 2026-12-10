@@ -9,6 +9,29 @@
       ]
     },
     {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Directed by Emilio Fernández, "
+        },
+        {
+          "text": "Enamorada",
+          "italic": true
+        },
+        {
+          "text": " is a Mexican romantic melodrama set during the Mexican Revolution in the colonial city of Cholula, Puebla. The film follows General José Juan Reyes, a revolutionary commander who falls in love with Beatriz Peñafiel, the daughter of a wealthy local businessman. Despite her initial hostility toward him, Reyes gradually challenges Beatriz's social position and personal convictions. Set against the backdrop of revolutionary upheaval, the film explores the relationship between love, social class, tradition, and religious devotion, incorporating Catholic imagery, church spaces, and religious practices into its portrayal of Mexican cultural identity."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "event",
       "uuid": "9e4a808a-4251-41cd-af2f-5bc3e3bbd52e",
       "includes": [
@@ -35,7 +58,7 @@
   "created_by": "ivanbrea",
   "title": "Enamorada (1946)",
   "slug": "enamorada-1946",
-  "updated_at": "2026-12-10T16:53:11.021Z",
+  "updated_at": "2026-12-10T16:53:55.382Z",
   "updated_by": "ivanbrea",
   "autogenerate": {
     "enabled": false,
