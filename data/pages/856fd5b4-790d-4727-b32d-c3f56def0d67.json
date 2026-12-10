@@ -9,6 +9,37 @@
       ]
     },
     {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Directed by Emilio Fernández, "
+        },
+        {
+          "text": "María Candelaria",
+          "italic": true
+        },
+        {
+          "text": " is a Mexican romantic melodrama set in the Indigenous community of Xochimilco, Mexico. The film follows María Candelaria, a young Indigenous woman ostracized by her community because of her mother’s reputation, with the only real good relationship being with her fiancé, Lorenzo Rafael. As the couple struggles against poverty, social prejudice, and the hostility of their fellow villagers, the film explores the relationship between Indigenous identity, social exclusion, and religious devotion. Catholic imagery, religious traditions, and communal practices form an important part of the film's representation of rural Mexican life. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "event",
       "uuid": "5a0ec49f-4b05-4077-8ea9-a344a9f909d0",
       "includes": [
@@ -35,7 +66,7 @@
   "created_by": "ivanbrea",
   "title": "María Candelaria (1943)",
   "slug": "maria-candelaria-1943",
-  "updated_at": "2026-12-10T16:51:56.619Z",
+  "updated_at": "2026-12-10T16:52:55.603Z",
   "updated_by": "ivanbrea",
   "autogenerate": {
     "enabled": false,
