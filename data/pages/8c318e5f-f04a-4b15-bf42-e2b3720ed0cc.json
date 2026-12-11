@@ -61,6 +61,42 @@
                   "text": ""
                 }
               ]
+            },
+            {
+              "type": "image",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Mar%C3%ADa_F%C3%A9lix_1947.jpg/500px-Mar%C3%ADa_F%C3%A9lix_1947.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+              "caption": "María Félix (1914–2002), renowned Mexican actress and leading figure of the Golden Age of Mexican Cinema, pictured in \"The Kneeling Goddess\" (1947).",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Publicity_photo_of_Pedro_Armend%C3%A1riz_in_3_Godfathers_%281948%29.jpg/500px-Publicity_photo_of_Pedro_Armend%C3%A1riz_in_3_Godfathers_%281948%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+              "caption": "Pedro Armendáriz (1912–1963), prominent Mexican actor and leading figure of the Golden Age of Mexican Cinema, pictured in \"3 Godfathers\" (1948).",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
             }
           ]
         },
@@ -313,6 +349,6 @@
   "slug": "brief-overview-of-the-golden-age-of-mexican-c",
   "created_at": "2026-12-10T16:40:00.737Z",
   "created_by": "ivanbrea",
-  "updated_at": "2026-12-11T00:41:51.873Z",
+  "updated_at": "2026-12-11T00:48:33.915Z",
   "updated_by": "ivanbrea"
 }
