@@ -120,11 +120,16 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Berg, Charles Ramírez. "
+          "text": "Berg, Charles Ramírez."
+        },
+        {
+          "text": " ",
+          "link": "https://utpress.utexas.edu/9781477308059/"
         },
         {
           "text": "The Classical Mexican Cinema: The Poetics of the Exceptional Golden Age Film",
-          "italic": true
+          "italic": true,
+          "link": "https://utpress.utexas.edu/9781477308059/"
         },
         {
           "text": ". First edition, University of Texas press, 2015. Texas Film and Media Studies Series."
@@ -147,7 +152,8 @@
         },
         {
           "text": "Celluloid Nationalism and Other Melodramas: From Post-Revolutionary Mexico to fin de siglo Mexamerica",
-          "italic": true
+          "italic": true,
+          "link": "https://sunypress.edu/Books/C/Celluloid-Nationalism-and-Other-Melodramas"
         },
         {
           "type": "link",
@@ -179,7 +185,8 @@
         },
         {
           "text": "The White Indians of Mexican Cinema Racial Masquerade throughout the Golden Age",
-          "italic": true
+          "italic": true,
+          "link": "https://sunypress.edu/Books/T/The-White-Indians-of-Mexican-Cinema"
         },
         {
           "type": "link",
@@ -211,7 +218,8 @@
         },
         {
           "text": "Mexican Cinema/Mexican Women",
-          "italic": true
+          "italic": true,
+          "link": "https://uapress.arizona.edu/book/mexican-cinema-mexican-woman-1940-1950"
         },
         {
           "type": "link",
@@ -246,7 +254,12 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Hershfield, Joanne, and David Maciel, editors. Mexico's Cinema: A Century of Film and Filmmakers"
+          "text": "Hershfield, Joanne, and David Maciel, editors. "
+        },
+        {
+          "text": "Mexico's Cinema: A Century of Film and Filmmakers",
+          "italic": true,
+          "link": "https://www.bloomsbury.com/us/mexicos-cinema-9798216286042/"
         },
         {
           "type": "link",
@@ -277,11 +290,17 @@
           "text": "Janzen, Rebecca. "
         },
         {
+          "text": "Unholy Trinity: State, Church, and Film in Mexico",
+          "italic": true,
+          "link": "https://sunypress.edu/Books/U/Unholy-Trinity2"
+        },
+        {
           "type": "link",
           "url": "https://sunypress.edu/Books/U/Unholy-Trinity2",
           "children": [
             {
-              "text": "Unholy Trinity: State, Church, and Film in Mexico"
+              "text": "",
+              "italic": true
             }
           ]
         },
@@ -302,19 +321,36 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Mora, Sergio de la. "
+          "text": "Mora, Sergio de la."
         },
         {
           "type": "link",
           "url": "https://utpress.utexas.edu/9780292782310/",
           "children": [
             {
-              "text": "Cinemachismo: Masculinities and Sexuality in Mexican Film"
+              "text": ""
             }
           ]
         },
         {
-          "text": ". 1st ed, University of Texas Press, 2006."
+          "text": "The Classical Mexican Cinema: The Poetics of the Exceptional Golden Age Films",
+          "italic": true,
+          "link": "https://utpress.utexas.edu/9781477308059/"
+        },
+        {
+          "text": "."
+        },
+        {
+          "type": "link",
+          "url": "https://utpress.utexas.edu/9780292782310/",
+          "children": [
+            {
+              "text": ""
+            }
+          ]
+        },
+        {
+          "text": "1st ed, University of Texas Press, 2006."
         }
       ]
     },
@@ -333,11 +369,16 @@
           "text": "Noble, Andrea. "
         },
         {
+          "text": "Mexican National Cinema",
+          "italic": true,
+          "link": "https://www.routledge.com/Mexican-National-Cinema/Noble/p/book/9780415230100"
+        },
+        {
           "type": "link",
           "url": "https://www.routledge.com/Mexican-National-Cinema/Noble/p/book/9780415230100",
           "children": [
             {
-              "text": "Mexican National Cinema."
+              "text": "."
             }
           ]
         },
@@ -361,11 +402,16 @@
           "text": "Tierney, Dolores. "
         },
         {
+          "text": "Emilio Fernández: Pictures in the margins",
+          "italic": true,
+          "link": "https://manchesteruniversitypress.co.uk/9780719088445/"
+        },
+        {
           "type": "link",
           "url": "https://manchesteruniversitypress.co.uk/9780719088445/",
           "children": [
             {
-              "text": "Emilio Fernández: Pictures in the Margins"
+              "text": ""
             }
           ]
         },
@@ -383,6 +429,6 @@
   "slug": "selected-scholarly-bibliography-books-on-the",
   "created_at": "2026-12-10T17:07:00.825Z",
   "created_by": "ivanbrea",
-  "updated_at": "2026-12-10T21:02:26.568Z",
+  "updated_at": "2026-12-11T15:36:59.211Z",
   "updated_by": "ivanbrea"
 }
