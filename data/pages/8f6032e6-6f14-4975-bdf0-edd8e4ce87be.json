@@ -69,7 +69,11 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "1. About the Project"
+                  "text": "1. "
+                },
+                {
+                  "text": "About the Project",
+                  "link": "https://ivanbrea.github.io/annotatingreligionmexicancinema/"
                 }
               ]
             },
@@ -77,7 +81,11 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "2. The Golden Age of Mexican Cinema: A Brief Overview"
+                  "text": "2. "
+                },
+                {
+                  "text": "Brief Overview of the Golden Age of Mexican Cinema",
+                  "link": "https://ivanbrea.github.io/annotatingreligionmexicancinema/pages/brief-overview-of-the-golden-age-of-mexican-c/"
                 }
               ]
             },
@@ -85,7 +93,11 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "3. Director Profile: Emilio Fernández (1904–1986)"
+                  "text": "3. "
+                },
+                {
+                  "text": "Director Profile: Emilio Fernández (1904–1986)",
+                  "link": "https://ivanbrea.github.io/annotatingreligionmexicancinema/pages/director-profile-emilio-fernandez-1904-1986/"
                 }
               ]
             },
@@ -93,7 +105,11 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "4. Film I: María Candelaria (1943)"
+                  "text": "4. "
+                },
+                {
+                  "text": "Film I: María Candelaria (1943)",
+                  "link": "https://ivanbrea.github.io/annotatingreligionmexicancinema/pages/maria-candelaria-1943/"
                 }
               ]
             },
@@ -101,7 +117,11 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "5. Film II: Enamorada (1946)"
+                  "text": "5."
+                },
+                {
+                  "text": " Film II: Enamorada (1946)",
+                  "link": "https://ivanbrea.github.io/annotatingreligionmexicancinema/pages/enamorada-1946/"
                 }
               ]
             },
@@ -109,7 +129,11 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "6. Film III: Río Escondido (1947)"
+                  "text": "6. "
+                },
+                {
+                  "text": "Film III: Río Escondido (1947)",
+                  "link": "https://ivanbrea.github.io/annotatingreligionmexicancinema/pages/rio-escondido-1947/"
                 }
               ]
             },
@@ -117,7 +141,11 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "7. Further Essential Films of the Golden Age of Mexican Cinema"
+                  "text": "7."
+                },
+                {
+                  "text": " Additional Essential Films of the Golden Age of Mexican Cinema",
+                  "link": "https://ivanbrea.github.io/annotatingreligionmexicancinema/pages/additional-essential-films-of-the-golden-age/"
                 }
               ]
             },
@@ -125,7 +153,11 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "8. Selected Scholarly Bibliography: Books on the Golden Age of Mexican Cinema"
+                  "text": "8."
+                },
+                {
+                  "text": " Selected Scholarly Bibliography: Books on the Golden Age of Mexican Cinema",
+                  "link": "https://ivanbrea.github.io/annotatingreligionmexicancinema/pages/selected-scholarly-bibliography-books-on-the/"
                 }
               ]
             },
@@ -133,7 +165,34 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "9. Index"
+                  "text": "9. "
+                },
+                {
+                  "text": "Index",
+                  "link": "https://ivanbrea.github.io/annotatingreligionmexicancinema/tags/"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "\n"
+                },
+                {
+                  "text": "For navigation, please refer to the above Table of Contents or select the three horizontal lines in the upper left corner to view all navigation panels.",
+                  "italic": true
+                },
+                {
+                  "text": "\n\n"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
                 }
               ]
             }
@@ -237,7 +296,7 @@
   "created_at": "2026-12-04T18:30:46.403Z",
   "created_by": "ivanbrea",
   "title": "Annotating Religion: An Audiovisual Corpus of Religious Representation and Spiritual Devotion in Golden Age Mexican Cinema",
-  "updated_at": "2026-12-11T01:02:49.281Z",
+  "updated_at": "2026-12-11T01:14:04.457Z",
   "updated_by": "ivanbrea",
   "autogenerate": {
     "enabled": false,
