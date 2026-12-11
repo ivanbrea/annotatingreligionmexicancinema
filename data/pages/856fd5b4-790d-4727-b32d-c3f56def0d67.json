@@ -12,14 +12,6 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
           "text": "Directed by Emilio Fernández, "
         },
         {
@@ -64,9 +56,9 @@
   ],
   "created_at": "2026-12-04T18:34:18.644Z",
   "created_by": "ivanbrea",
-  "title": "María Candelaria (1943)",
-  "slug": "maria-candelaria-1943",
-  "updated_at": "2026-12-10T16:54:12.591Z",
+  "title": " Film I: María Candelaria (1943)",
+  "slug": "film-i-maria-candelaria-1943",
+  "updated_at": "2026-12-11T14:27:59.228Z",
   "updated_by": "ivanbrea",
   "autogenerate": {
     "enabled": false,
