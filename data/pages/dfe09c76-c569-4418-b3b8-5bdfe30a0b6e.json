@@ -9,9 +9,18 @@
       ]
     },
     {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "",
+          "italic": true
+        }
+      ]
+    },
+    {
       "type": "image",
-      "url": "https://cdn.kpbs.org/dims4/default/1c181b8/2147483647/strip/true/crop/2930x1805+0+50/resize/1760x1084!/format/webp/quality/90/?url=http%3A%2F%2Fkpbs-brightspot.s3.us-west-2.amazonaws.com%2Fed%2Fb1%2F95b8cb7345dbaf5d5f9cf689e23b%2Fvictimsofsin-image-06.jpg",
-      "caption": "Víctimas del pecado (Emilio Fernández, 1951). ",
+      "url": "https://unamcloud.blob.core.windows.net/eventos/30151/alla-en-el-rancho-grande-194901.jpg",
+      "caption": "Allá en el Rancho Grande (Fernando de Fuentes, 1936).",
       "children": [
         {
           "text": ""
@@ -22,8 +31,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "",
-          "italic": true
+          "text": ""
         }
       ]
     },
@@ -174,9 +182,17 @@
       ]
     },
     {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "image",
-      "url": "https://unamcloud.blob.core.windows.net/eventos/30151/alla-en-el-rancho-grande-194901.jpg",
-      "caption": "Allá en el Rancho Grande (Fernando de Fuentes, 1936).",
+      "url": "https://cdn.kpbs.org/dims4/default/1c181b8/2147483647/strip/true/crop/2930x1805+0+50/resize/1760x1084!/format/webp/quality/90/?url=http%3A%2F%2Fkpbs-brightspot.s3.us-west-2.amazonaws.com%2Fed%2Fb1%2F95b8cb7345dbaf5d5f9cf689e23b%2Fvictimsofsin-image-06.jpg",
+      "caption": "Víctimas del pecado (Emilio Fernández, 1951).",
       "children": [
         {
           "text": ""
@@ -200,6 +216,6 @@
   "slug": "additional-essential-films-of-the-golden-age",
   "created_at": "2026-12-10T17:02:06.491Z",
   "created_by": "ivanbrea",
-  "updated_at": "2026-12-11T00:54:29.420Z",
+  "updated_at": "2026-12-11T01:23:51.307Z",
   "updated_by": "ivanbrea"
 }
