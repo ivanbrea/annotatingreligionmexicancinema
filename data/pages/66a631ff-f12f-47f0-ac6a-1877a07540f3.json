@@ -120,34 +120,6 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Berg, Charles Ramírez."
-        },
-        {
-          "text": " ",
-          "link": "https://utpress.utexas.edu/9781477308059/"
-        },
-        {
-          "text": "The Classical Mexican Cinema: The Poetics of the Exceptional Golden Age Film",
-          "italic": true,
-          "link": "https://utpress.utexas.edu/9781477308059/"
-        },
-        {
-          "text": ". First edition, University of Texas press, 2015. Texas Film and Media Studies Series."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
           "text": "Dever, Susan. "
         },
         {
@@ -399,6 +371,30 @@
       "type": "paragraph",
       "children": [
         {
+          "text": "Ramírez Berg, Charles. "
+        },
+        {
+          "text": "The Classical Mexican Cinema: The Poetics of the Exceptional Golden Age Film",
+          "italic": true,
+          "link": "https://utpress.utexas.edu/9781477308059/?googsrc=ai-uk"
+        },
+        {
+          "text": ". First edition, University of Texas press, 2015. Texas Film and Media Studies Series"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
           "text": "Tierney, Dolores. "
         },
         {
@@ -429,6 +425,6 @@
   "slug": "selected-scholarly-bibliography-books-on-the",
   "created_at": "2026-12-10T17:07:00.825Z",
   "created_by": "ivanbrea",
-  "updated_at": "2026-12-11T15:36:59.211Z",
+  "updated_at": "2026-12-22T11:50:45.672Z",
   "updated_by": "ivanbrea"
 }
